@@ -63,9 +63,14 @@ It is a natural,oldest and most preffered method of drawing rangoli. but it requ
 
 ### Rangoli cone (or) Rangoli cone
 
-![Fig[7]: rangoli pen](https://www.google.co.in/imgres?imgurl=https%3A%2F%2Flqp-p-imgs.s3-ap-south-1.amazonaws.com%2Ffaceview%2Fig%2Fac%2Fa7b%2Faffimgs%2Faz-large-10286.jpg&imgrefurl=https%3A%2F%2Fglowroad.com%2Frangoli-outliner-pen-set-of-12-used-to-outline-rangoli-using-marble-colours%2Faz%2FB01FW5GZUG&docid=Bpx5UUClSaZ3zM&tbnid=k6RyKvTH7qf67M%3A&vet=12ahUKEwjrmPCc6ZXgAhXLWisKHeMuCpg4ZBAzKDswO3oECAEQPA..i&w=427&h=500&bih=744&biw=1522&q=rangoli%20drawing%20tool&ved=2ahUKEwjrmPCc6ZXgAhXLWisKHeMuCpg4ZBAzKDswO3oECAEQPA&iact=mrc&uact=8) 
+![Fig[7]:Rangoli pen](https://www.google.co.in/imgres?imgurl=https%3A%2F%2Fi.ytimg.com%2Fvi%2FbpRD9oCJJeU%2Fmaxresdefault.jpg&imgrefurl=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DbpRD9oCJJeU&docid=y4MOiYaNZecnYM&tbnid=yM00jZmIizDv-M%3A&vet=10ahUKEwif5J-W6ZXgAhUZWCsKHcVqAT0QMwhzKBkwGQ..i&w=1280&h=720&bih=744&biw=1522&q=rangoli%20drawing%20tool&ved=0ahUKEwif5J-W6ZXgAhUZWCsKHcVqAT0QMwhzKBkwGQ&iact=mrc&uact=8)
+
+The rongoli machine is a simple machine which uses the gravity for the outflow of the rangoli.The designs of the rangoli can be changed by changing the nozzle of the rangoli pen
 
 
+### netted pattern rangoli drawing
+
+![Fig[8]: netted pattern](http://www.rangoliworld.org/images/rangoli-instrument-collection.jpg)
 
   
 
