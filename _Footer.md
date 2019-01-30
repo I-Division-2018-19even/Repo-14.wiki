@@ -33,6 +33,35 @@ thus it is sturdy, The accuracy of this machine is in the range of 5mm to 7mm. T
 
 
 
+### The rangoli drawing BOT
+
+fig[3]
+
+
+
+This simple looking cute little robot consists of various complex mechanisms to draw the rangoli,this bot takes images from the computer and executes the run-line code and the sends the encoded photo to the bot.The bot uses GPS technology for movement and proper alignment.The robot has a camera installed,which constantly clicks the photos and sends them to the computer,wherein these images are processed and the robot is guided.The bot uses servo moters and vibrators to pour the ragoli.
+
+
+fig[4]
+
+
+ ### The Rangoli   Robot 
+
+fig[5]
+
+
+This robot uses the MATLAB software to print the image.The image to be printed is given to the machine through MATLAB,which converts the colour image into a binary imag(the binary image consists of 1's and 0's)and is sent to the robot. After getting all the required data the robot starts drawing the image pixel by pixel.
+
+## manual or direct solutions
+***
+ ### by free hand drawing
+
+![Fig[6] free hand rangoli drawing](https://www.google.co.in/imgres?imgurl=https%3A%2F%2Fglobindian.files.wordpress.com%2F2015%2F09%2Frangoli-kolam-hindu-woman-drawing-india-3.jpg%3Fw%3D650&imgrefurl=https%3A%2F%2Fglobindian.wordpress.com%2F2015%2F09%2F26%2Fwhy-modern-art-is-so-ugly-implications-on-individual-psyche-and-society%2Frangoli-kolam-hindu-woman-drawing-india-3%2F&docid=uoCM82UC6Zi76M&tbnid=rDIGpa7in1uaLM%3A&vet=10ahUKEwiTtY2r45XgAhXIe30KHYBpARYQMwimASgwMDA..i&w=650&h=884&bih=744&biw=1522&q=rangoli%20drawing&ved=0ahUKEwiTtY2r45XgAhXIe30KHYBpARYQMwimASgwMDA&iact=mrc&uact=8)
+
+
+
+
+
 
   
 
