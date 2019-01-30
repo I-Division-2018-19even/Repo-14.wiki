@@ -56,8 +56,7 @@ This robot uses the MATLAB software to print the image.The image to be printed i
 ***
  ### by free hand drawing
 
-![Fig[6] free hand rangoli drawing](https://www.google.co.in/imgres?imgurl=https%3A%2F%2Fglobindian.files.wordpress.com%2F2015%2F09%2Frangoli-kolam-hindu-woman-drawing-india-3.jpg%3Fw%3D650&imgrefurl=https%3A%2F%2Fglobindian.wordpress.com%2F2015%2F09%2F26%2Fwhy-modern-art-is-so-ugly-implications-on-individual-psyche-and-society%2Frangoli-kolam-hindu-woman-drawing-india-3%2F&docid=uoCM82UC6Zi76M&tbnid=rDIGpa7in1uaLM%3A&vet=10ahUKEwiTtY2r45XgAhXIe30KHYBpARYQMwimASgwMDA..i&w=650&h=884&bih=744&biw=1522&q=rangoli%20drawing&ved=0ahUKEwiTtY2r45XgAhXIe30KHYBpARYQMwimASgwMDA&iact=mrc&uact=8)
-
+![fig[6]: free hand drawing](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQeBj7QuTqe0TmpA1DAMcxOp4UXfAX3f6-1QM0EQ9-V9-si_g6J)
 
 
 
