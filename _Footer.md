@@ -58,7 +58,12 @@ This robot uses the MATLAB software to print the image.The image to be printed i
 
 ![fig[6]: free hand drawing](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQeBj7QuTqe0TmpA1DAMcxOp4UXfAX3f6-1QM0EQ9-V9-si_g6J)
 
+It is a natural,oldest and most preffered method of drawing rangoli. but it requires lot of energy,human effort and time,though it is the most perfect of drawing rangoli.
 
+
+### Rangoli cone (or) Rangoli cone
+
+![Fig[7]: rangoli pen](https://www.google.co.in/imgres?imgurl=https%3A%2F%2Flqp-p-imgs.s3-ap-south-1.amazonaws.com%2Ffaceview%2Fig%2Fac%2Fa7b%2Faffimgs%2Faz-large-10286.jpg&imgrefurl=https%3A%2F%2Fglowroad.com%2Frangoli-outliner-pen-set-of-12-used-to-outline-rangoli-using-marble-colours%2Faz%2FB01FW5GZUG&docid=Bpx5UUClSaZ3zM&tbnid=k6RyKvTH7qf67M%3A&vet=12ahUKEwjrmPCc6ZXgAhXLWisKHeMuCpg4ZBAzKDswO3oECAEQPA..i&w=427&h=500&bih=744&biw=1522&q=rangoli%20drawing%20tool&ved=2ahUKEwjrmPCc6ZXgAhXLWisKHeMuCpg4ZBAzKDswO3oECAEQPA&iact=mrc&uact=8) 
 
 
 
