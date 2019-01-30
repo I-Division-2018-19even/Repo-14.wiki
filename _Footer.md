@@ -22,7 +22,7 @@ Yotube,internet,books,journals,DIY's,and some particular online sites
 ***
 ### The Rangavalli
 
-@photo(the rangavalli machine)
+
 
 
 Its basically a ragoli machine mounted on a X-Y plotter. The rangavalli machine is designed to work outdoor in the field 
