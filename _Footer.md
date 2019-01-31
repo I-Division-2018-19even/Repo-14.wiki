@@ -63,8 +63,7 @@ It is a natural,oldest and most preffered method of drawing rangoli. but it requ
 
 ### Rangoli cone (or) Rangoli cone
 
-![Fig[7]:Rangoli pen](https://www.google.co.in/imgres?imgurl=https%3A%2F%2Fi.ytimg.com%2Fvi%2FbpRD9oCJJeU%2Fmaxresdefault.jpg&imgrefurl=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DbpRD9oCJJeU&docid=y4MOiYaNZecnYM&tbnid=yM00jZmIizDv-M%3A&vet=10ahUKEwif5J-W6ZXgAhUZWCsKHcVqAT0QMwhzKBkwGQ..i&w=1280&h=720&bih=744&biw=1522&q=rangoli%20drawing%20tool&ved=0ahUKEwif5J-W6ZXgAhUZWCsKHcVqAT0QMwhzKBkwGQ&iact=mrc&uact=8)
-
+_![Fig[7]:Rangoli pen](http://www.rangoliworld.org/images/flour_regulator.jpg)_
 The rongoli machine is a simple machine which uses the gravity for the outflow of the rangoli.The designs of the rangoli can be changed by changing the nozzle of the rangoli pen
 
 
