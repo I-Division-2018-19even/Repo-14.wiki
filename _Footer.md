@@ -73,7 +73,8 @@ The rongoli machine is a simple machine which uses the gravity for the outflow o
 
 This is another simple method of drawing rangoli. In this technique a netted instrument which has a pre-embossed design, in which when the rangoli powder is and added given small jerks the pre-embossed design is formed. 
 
-##**** A preface on the components used
-
-
+## **Preface on the components used**
 ***
+### DC motor
+
+![Fig[9]: working of dc motor](https://www-magneticinnovations-com.exactdn.com/wp-content/uploads/2018/08/DC-motor-how-it-works.jpg?strip=all&lossy=1&w=699&ssl=1)
