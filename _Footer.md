@@ -77,6 +77,8 @@ Built in SMPS for 5V generation
 
 https://youtu.be/pk3Up3YNx2M  [1*]
 
+reference:http://archive.fabacademy.org/2016/fablabvigyanashram/teamWork/machine.html
+
 
 ### The rangoli drawing BOT
 
@@ -84,7 +86,7 @@ https://youtu.be/pk3Up3YNx2M  [1*]
 
 This simple looking cute little robot consists of various complex mechanisms to draw the rangoli,this bot takes images from the computer and executes the run-line code and the sends the encoded photo to the bot.The bot uses GPS technology for movement and proper alignment.The robot has a camera installed,which constantly clicks the photos and sends them to the computer,wherein these images are processed and the robot is guided.The bot uses servo moters and vibrators to pour the ragoli.
 
-
+reference:
 
 
  ### The Rangoli   Robot 
