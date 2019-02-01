@@ -136,6 +136,7 @@ Low cost, home and small business CNCs require at least one software package to 
 
 1.7 inch (43.2 x 43.2 mm) faceplate. The NEMA 17 is larger and higher torque. NEMA 17 size, with approximately the following specifications, can also work: 1.5A to 1.8A current per phase 1-4 volts 3 to 8 mH inductance per phase 44 N·cm (62oz·in, 4.5kg·cm) or more holding torque 1.8 or 0.9 degrees per step (200/400 steps/rev respectively) 200-steps-per-revolution, NEMA 17 (1.7 in square foot print, 5mm shaft diameter), 12V motor. The Mosaic stepper is typical of common high resolution motors – a full revolution requires 200 steps, while each step turns the shaft only 1.8° for a full step, or 0.9° in half-stepping mode. This sized motor is commonly used in household appliances, medical equipment, stage lighting devices, and in various industrial control applications.[6] Motor Driver for XY-Plotter In this project, Single Axis TB6600 Stepper Motor Driver IC is used to control the stepper motors. The pin description of stepper motor driver is shown in  the Table
 
+![Fig[11]](https://user-images.githubusercontent.com/46932559/52137162-f713b500-266f-11e9-807a-399dbd6082be.png)
 
 
 
