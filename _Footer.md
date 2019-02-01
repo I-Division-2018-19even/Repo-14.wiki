@@ -96,3 +96,7 @@ The servo motors are the widely used speed drives due to their exceptional funct
 **working of servo motors**:
 
 ![Fig[10]:components of the servo motors](https://www.engineersgarage.com/sites/default/files/imagecache/Original/wysiwyg_imageupload/1/Servo%20Components.jpg)
+
+The servo motor is essentially made up of four components,a normal servo motor,a gear reduction unit,a position sensing unit and control circuit.A gear mechanism is connected to the DC motor which gives the feedback to the position sensor
+the output of the motor is provided to the servo arm through servo spline(it is basically a gear mechanism),from the gear box.
+A servo has three motors a black wire connected to ground, a white/yellow wire connected to control unit and a red wire connected to power supply.
