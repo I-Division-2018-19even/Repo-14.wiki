@@ -107,6 +107,8 @@ Numerical control (NC) is the automation of machine tools that are operated by a
 ***
 materials for a given job. The choice of materials has a direct impact on performance, precision, repeatability, longevity, and mechanical noise transfer into the parts. The mechanical subsystem is The mechanical subsystem of a CNC provides the means needed to cut and machine various comprised of the guide system, the drive system, and the frame housing structure. Each of these systems has a direct impact on the aforementioned qualities of a CNC. The remainder of this section will focus on the types of these systems and look at the advantages and disadvantages of each.
 
+![](https://user-images.githubusercontent.com/46932559/52136943-52917300-266f-11e9-8ee5-d27b6703391b.png)
+
 ### Drive designs
 ***
 
