@@ -104,5 +104,5 @@ A servo has three motors a black wire connected to ground, a white/yellow wire c
 ### Stepper motor
 
 
-![Fig[11]:Stepper motor](https://www.orientalmotor.com/stepper-motors/2-phase-stepper-motors.html)
+![Fig[11]:Stepper motor](https://dzevsq2emy08i.cloudfront.net/paperclip/technology_image_uploaded_images/23983/default/Nema%2023%20Redo.jpg?1372864476)
 
