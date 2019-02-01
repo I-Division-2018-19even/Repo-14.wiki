@@ -61,7 +61,7 @@ This robot uses the MATLAB software to print the image.The image to be printed i
 It is a natural,oldest and most preffered method of drawing rangoli. but it requires lot of energy,human effort and time,though it is the most perfect of drawing rangoli.
 
 
-### Rangoli cone (or) Rangoli cone
+### Rangoli pen (or) Rangoli cone
 
 _![Fig[7]:Rangoli pen](http://www.rangoliworld.org/images/flour_regulator.jpg)_
 The rongoli machine is a simple machine which uses the gravity for the outflow of the rangoli.The designs of the rangoli can be changed by changing the nozzle of the rangoli pen
@@ -79,33 +79,5 @@ This is another simple method of drawing rangoli. In this technique a netted ins
 
 ![Fig[9]: working of dc motor](https://www-magneticinnovations-com.exactdn.com/wp-content/uploads/2018/08/DC-motor-how-it-works.jpg?strip=all&lossy=1&w=699&ssl=1)
 
-
-
-
-
-
-
-
-
-### Servo motor
-
-![Fig[9]:servo motor](https://w3.siemens.com/mcms/mc-solutions/en/motors/motion-control-motors/simotics-s-servomotors/simotics-s-1ft7/PublishingImages/simotics-s-1ft7.jpg)
-
-
-The servo motors are the widely used speed drives due to their exceptional functions which include high accuracy positioning ,quick reversing and exceptional performance.
-
-**working of servo motors**:
-
-![Fig[10]:components of the servo motors](https://www.engineersgarage.com/sites/default/files/imagecache/Original/wysiwyg_imageupload/1/Servo%20Components.jpg)
-
-The servo motor is essentially made up of four components,a normal servo motor,a gear reduction unit,a position sensing unit and control circuit.A gear mechanism is connected to the DC motor which gives the feedback to the position sensor
-the output of the motor is provided to the servo arm through servo spline(it is basically a gear mechanism),from the gear box.
-A servo has three motors a black wire connected to ground, a white/yellow wire connected to control unit and a red wire connected to power supply.
- 
-### Stepper motor
-
-
-![Fig[11]:Stepper motor](https://dzevsq2emy08i.cloudfront.net/paperclip/technology_image_uploaded_images/23983/default/Nema%2023%20Redo.jpg?1372864476)
-
-stepper motor due to its ability to make precise movements finds application in almost everything. The stepper motor is a brushless motor that rotates in steps as it can be moved a precise position without a feedback sensor.T
-
+It is a type of brushed electromrotor, which consists of two parts a stator and a rotor. The rotor is covered by a permanent magnet(PMDC){which is placed in a appropriate positions} or electromagnetic windings(SWDC){where the rotor is wound across numerous windings}and they are located putside the motor.
+The rotor or the armature is located inside.The rotor contains coil windings which when are supplied DC to them produce magnetic field. The rotataion is caused due to the fact that the rotor is attrscted by the opposite poles while the stator stays intact to the same position
