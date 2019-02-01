@@ -138,6 +138,11 @@ Low cost, home and small business CNCs require at least one software package to 
 
 ![Fig[11]](https://user-images.githubusercontent.com/46932559/52137162-f713b500-266f-11e9-807a-399dbd6082be.png)
 
+### Software Installation
+ Mach3 is distributed by ArtSoft USA over the Internet. When run the downloaded file, will be guided through the usual installation steps for a Windows program such as accepting the license conditions and selecting the folder for Mach3.ArtSoft USA recommends that allow Mach3 to use its default installation folder C:\Mach3. Need the parallel port driver to interface with the machine tool. Because Mach3 interface to the motor drivers, limit switches, and other hardware through the PC’s parallel port(s).
+
+
+
 
 
 ## manual or direct solutions
