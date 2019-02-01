@@ -75,27 +75,65 @@ Built in SMPS for 5V generation
 
 **working video**
 
-https://youtu.be/pk3Up3YNx2M
+https://youtu.be/pk3Up3YNx2M  [1*]
 
 
 ### The rangoli drawing BOT
 
-fig[3]
+fig[7]
 
 
 
 This simple looking cute little robot consists of various complex mechanisms to draw the rangoli,this bot takes images from the computer and executes the run-line code and the sends the encoded photo to the bot.The bot uses GPS technology for movement and proper alignment.The robot has a camera installed,which constantly clicks the photos and sends them to the computer,wherein these images are processed and the robot is guided.The bot uses servo moters and vibrators to pour the ragoli.
 
 
-fig[4]
+fig[8]
 
 
  ### The Rangoli   Robot 
 
-fig[5]
+fig[9]
 
 
 This robot uses the MATLAB software to print the image.The image to be printed is given to the machine through MATLAB,which converts the colour image into a binary imag(the binary image consists of 1's and 0's)and is sent to the robot. After getting all the required data the robot starts drawing the image pixel by pixel.
+
+## **X-Y plotter mechanism**
+***
+![Fig[10]: X-Y plotter mechanism](https://www.stemfinity.com/image/cache/catalog/Makeblock/Makeblock-XY-PlotterRobotKitv2.0-withElectronics-2-500x554.jpg)
+
+Numerical control (NC) is the automation of machine tools that are operated by abstractly programmed commands encoded on a storage medium, as opposed to control manually via hand wheels or levers, or mechanically automated via cams alone. In modern CNC systems, end-to-end component design is highly automated using computer-aided design (CAD) and computer-aided manufacturing (CAM) programs. The programs produce a computer file that is interpreted to extract the commands needed to operate a particular machine via a postprocessor, and then loaded into the CNC machines for production.NC, and later CNC, allowed for tremendous increases in productivity for machine tools because the machines could be run automatically without requiring constant attention from their operator. The history of numerical control began when the automation of machine tools first incorporated concepts of abstractly programmable logic, and it continues today with the ongoing evolution of computer numerical control (CNC) technology. The first NC machines were built in the 1940s and 1950s, based on existing tools that were modified with motors that moved the controls to follow points fed into the system on punched tape. These early servomechanisms were rapidly augmented with analog and digital computers, creating the modern computer numerical control (CNC) machine tools that have revolutionized the machining processes. Other methods of transferring CNC programs to machine tools, such as diskettes or direct connection of a portable computer, are also used. Punched tapes are more robust. Floppy disks, USB flash drives and local area networking have replaced the tapes to some degree, especially in larger environments that are highly integrated. The proliferation of CNC led to the need for new CNC standards that were not encumbered by licensing or particular design concepts, like APT. A number of different "standards" proliferated for a time, often based around vector graphics mark up languages supported by plotters. One such standard has since become very the "G-code" that was originally used on Gerber Scientific plotters and then adapted for CNC use. The file format became so widely used that it has been embodied in an EIA standard. In turn, while G-code is the predominant language used by CNC machines today, there is a push to supplant it with STEP-NC, a system that was deliberately designed for CNC, rather than grown from an existing plotter standard. While G-code is the most common method of programming, some machine-tool/control manufacturers also have invented their own proprietary "conversational" methods of programming, trying to make it easier to program simple parts and make set-up and modifications at the machine easier (such as Mazak's Mazatrol, Okuma's IGF, and Hurco).These have met with varying success. A more recent advancement in CNC interpreters is support of logical commands, known as parametric programming (also known as macro programming)
+
+### Mechanical review systems
+***
+materials for a given job. The choice of materials has a direct impact on performance, precision, repeatability, longevity, and mechanical noise transfer into the parts. The mechanical subsystem is The mechanical subsystem of a CNC provides the means needed to cut and machine various comprised of the guide system, the drive system, and the frame housing structure. Each of these systems has a direct impact on the aforementioned qualities of a CNC. The remainder of this section will focus on the types of these systems and look at the advantages and disadvantages of each.
+
+### Drive designs
+***
+
+The purpose of the drive mechanics is to transfer the torque provided by the electric drive motors into linear motion to move the tool head. Since CNC machines require linear movement in multiple axes, multiple screw systems are most often used to accomplish this goal. These systems offer a simple and compact means of transmitting power and motion with excellent reliability. For these machines, the screws are turned by motors, generating linear motion and thrust in the nut. There are two main types of screws and both power screws and ball screws operate in this way. However, the differences arise in the efficiency with which this motion is transmitted, the friction loss, the allowable rotational speed, and the required linear speeds.
+
+### Communications
+***
+In order for the CNC to process any design implanted into it, the machine must have a connection system between itself and the software being used by the computer. Many connections used today are very common to people from using cable linking to add pictures to their computer hard drive or using a modem connection to log on to the internet. We will discuss the four major types of communication systems between computers and other hardware including
+
+• USB Ports
+ • Serial Ports
+ • Parallel Ports 
+• Ethernet
+
+### Software
+***
+Low cost, home and small business CNCs require at least one software package to operate. This is the basic package which allows the user to open a graphics file and command the system to machine the part. There are several basic interface software
+• Mach 3 
+• EMC (Enhanced Machine Controller) 
+• BOB CAD CNC
+ • Desk CNC
+
+### Electrical
+***
+
+1.7 inch (43.2 x 43.2 mm) faceplate. The NEMA 17 is larger and higher torque. NEMA 17 size, with approximately the following specifications, can also work: 1.5A to 1.8A current per phase 1-4 volts 3 to 8 mH inductance per phase 44 N·cm (62oz·in, 4.5kg·cm) or more holding torque 1.8 or 0.9 degrees per step (200/400 steps/rev respectively) 200-steps-per-revolution, NEMA 17 (1.7 in square foot print, 5mm shaft diameter), 12V motor. The Mosaic stepper is typical of common high resolution motors – a full revolution requires 200 steps, while each step turns the shaft only 1.8° for a full step, or 0.9° in half-stepping mode. This sized motor is commonly used in household appliances, medical equipment, stage lighting devices, and in various industrial control applications.[6] Motor Driver for XY-Plotter In this project, Single Axis TB6600 Stepper Motor Driver IC is used to control the stepper motors. The pin description of stepper motor driver is shown in  the Table
+
 
 ## manual or direct solutions
 ***
