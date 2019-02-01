@@ -141,7 +141,12 @@ Low cost, home and small business CNCs require at least one software package to 
 ### Software Installation
  Mach3 is distributed by ArtSoft USA over the Internet. When run the downloaded file, will be guided through the usual installation steps for a Windows program such as accepting the license conditions and selecting the folder for Mach3.ArtSoft USA recommends that allow Mach3 to use its default installation folder C:\Mach3. Need the parallel port driver to interface with the machine tool. Because Mach3 interface to the motor drivers, limit switches, and other hardware through the PC’s parallel port(s).
 
+### Hardware implementation of X-Y plotter mechanism
+***
+![fig[11]](https://user-images.githubusercontent.com/46932559/52137495-afd9f400-2670-11e9-9495-d8d07005d4de.png)
 
+
+XY-Plotter is a mini Computer Numerical Control (CNC) machine. XY-Plotter is a drawing robot based on make block platform, precision is 0.005mm, working area is 310mm × 390mm.In this project, specifications of a simple prototype XY- Plotter is achieved by drawing the figure, by writing the desired text with a theoretical resolution 0.005mm and maximum feed rate 50mm/minutes. If we want to use the XY- Plotter, we first open the Croal Draw Software. Next, we write desired text or plot the figure which we want to design and then save as dxf.file. Second, we open the Lazy CAM Software and .dxf file from Coral Draw is inserted to Lazy CAM Software to produce G Code. XY- Plotter is actually run with Mach3 Software using the G Code. We already use the .dxf and .dwf file type that changing G Code. Finally, the desired output is achieved and we can see it on the drawing paper.
 
 
 
