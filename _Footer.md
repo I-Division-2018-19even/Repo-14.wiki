@@ -73,8 +73,9 @@ Extruders and fans, 5A 12-24V (fuse can be exchanged for up to 10A capacity) 10V
 Motors, 5A 12-24V (fuse can be exchanged for up to 10A capacity) 10V-26V input voltage
 Built in SMPS for 5V generation
 
+**working video**
 
-
+https://youtu.be/pk3Up3YNx2M
 
 
 ### The rangoli drawing BOT
