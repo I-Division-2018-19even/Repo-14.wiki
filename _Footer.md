@@ -23,12 +23,7 @@ Yotube,internet,books,journals,DIY's,and some particular online sites
 ### The Rangavalli
 
 
-![Fig[1]: The Rangavalli machine](https://vigyanashram.files.wordpress.com/2017/01/15970584_607500396108280_1883389441_n1.png?w=1250&h=)
-
-Its basically a ragoli machine mounted on a X-Y plotter. The rangavalli machine is designed to work outdoor in the field 
-thus it is sturdy, The accuracy of this machine is in the range of 5mm to 7mm. This machine uses a unique X-Y plotter mechanism[2],which consists of two stepper motors which has high accuracy, thus easing out the work required during programming and assembly 
-
-![Fig[2]: X-Y plotter mechanism](http://archive.fabacademy.org/2016/fablabvigyanashram/teamWork/img/3dModel.jpg)
+![Fig[1]:The rangavalli machine](http://archive.fabacademy.org/2016/fablabvigyanashram/teamWork/img/mainFrame.jpg)
 
 
 
