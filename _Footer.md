@@ -28,9 +28,16 @@ Yotube,internet,books,journals,DIY's,and some particular online sites
 _![Fig[2]: mechanisms of the movable body support](http://archive.fabacademy.org/2016/fablabvigyanashram/teamWork/img/roller.jpg)_
 
 
-### **Body an Frame of the X-Y plotter**
+### **Body and Frame of the X-Y plotter**
 ***
 ![X-Y plotter mechanism](http://archive.fabacademy.org/2016/fablabvigyanashram/teamWork/img/crossOver.png)
+
+The Rangavalli is  the machine which is designed to work outdoor on field, so while drawing the machine is as sturdy as possible. While making the Rangavalli the accuracy of the mechanism can be in the range of 5 to 7 mm.The X-Y mechanism is used, which is very accurate and uses two stepper motors, which in terms eases the programming and troubleshooting as well. By looking at the diagram which is included above is the red circle indicates the crossover of the timing belt which may cause the error.
+
+### **construction of the machine**
+***
+![fig[4]:X-Y plotter mechanism](http://archive.fabacademy.org/2016/fablabvigyanashram/teamWork/img/3dModel.jpg)
+
 
 
 
