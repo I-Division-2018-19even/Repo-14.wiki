@@ -96,6 +96,8 @@ reference:https://www.youtube.com/watch?v=W8Rcg6lYPcU
 
 This robot uses the MATLAB software to print the image.The image to be printed is given to the machine through MATLAB,which converts the colour image into a binary imag(the binary image consists of 1's and 0's)and is sent to the robot. After getting all the required data the robot starts drawing the image pixel by pixel.
 
+reference:https://www.youtube.com/watch?v=NW10pB-EoFg
+
 ## **X-Y plotter mechanism**
 ***
 ![Fig[10]: X-Y plotter mechanism](https://www.stemfinity.com/image/cache/catalog/Makeblock/Makeblock-XY-PlotterRobotKitv2.0-withElectronics-2-500x554.jpg)
