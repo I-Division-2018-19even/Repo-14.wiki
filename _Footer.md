@@ -226,5 +226,10 @@ the microcontroller; simply connect it to a computer with a USB cable or power i
 get started. The Mega is compatible with most shields designed for the Arduino Duemilanove or Diecimila.
 
 
+### IR sensor
+***
+IR (infrared) sensors detect infrared light. The IR light is transformed into an electric current, and this is detected by a voltage or amperage detector.A property of light-emitting diodes (LEDs) is that they produce a certain wavelength of light when an electric current is applied--but they also produce a current when they are subjected to the same wavelength light.
 
+![](https://electricalfundablog.com/wp-content/uploads/2018/09/How-Infrared-Sensor-Works_thumb.png)
 
+Infrared is light that has a wavelength longer than visible red light. The ranges of infrared include near infrared, mid infrared and far infrared, spanning wavelengths from about 710 nanometers (near infrared) to 100 micrometers (far infrared).
