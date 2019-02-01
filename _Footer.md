@@ -242,3 +242,17 @@ A breadboard is a simple device designed to let you create circuits without the 
 
  Basically, a bread board is an array of conductive metal clips encased in a box made of white ABS plastic, where each clip is insulated with another clips. There are a number of holes on the plastic box, arranged in a particular fashion. A typical bread board layout consists of two types of region also called strips. Bus strips and socket strips. Bus strips are usually used to provide power supply to the circuit. It consists of two columns, one for power voltage and other for ground.
 Socket strips are used to hold most of the components in a circuit. Generally it consists of two sections each with 5 rows and 64 columns. Every column is electrically connected from inside.
+
+### 2 channel relay
+***
+![](https://core-electronics.com.au/media/catalog/product/cache/1/image/650x650/fe1bcd18654db18f328c2faaaf3c690a/d/e/device17_1000.jpg)
+
+The relay module is an electrically operated switch that allows you to turn on or
+off a circuit using voltage and/or current much higher than a microcontroller could
+handle. There is no connection between the low voltage circuit operated by the
+microcontroller and the high power circuit. The relay protects each circuit from each
+other.
+The each channel in the module has three connections named NC, COM, and
+NO. Depending on the input signal trigger mode, the jumper cap can be placed at high 
+level effective mode which ‘closes’ the normally open (NO) switch at high level input and
+at low level effective mode which operates the same but at low level input.
