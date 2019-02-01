@@ -91,7 +91,7 @@ reference:
 
  ### The Rangoli   Robot 
 
-fig[9]
+![](https://user-images.githubusercontent.com/46932559/52138340-e0bb2880-2672-11e9-95ec-f040fe374c4b.png)
 
 
 This robot uses the MATLAB software to print the image.The image to be printed is given to the machine through MATLAB,which converts the colour image into a binary imag(the binary image consists of 1's and 0's)and is sent to the robot. After getting all the required data the robot starts drawing the image pixel by pixel.
