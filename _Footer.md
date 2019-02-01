@@ -94,3 +94,5 @@ This is another simple method of drawing rangoli. In this technique a netted ins
 The servo motors are the widely used speed drives due to their exceptional functions which include high accuracy positioning ,quick reversing and exceptional performance.
 
 **working of servo motors**:
+
+![Fig[10]:components of the servo motors](https://www.engineersgarage.com/sites/default/files/imagecache/Original/wysiwyg_imageupload/1/Servo%20Components.jpg)
