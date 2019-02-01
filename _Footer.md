@@ -78,3 +78,15 @@ This is another simple method of drawing rangoli. In this technique a netted ins
 ### DC motor
 
 ![Fig[9]: working of dc motor](https://www-magneticinnovations-com.exactdn.com/wp-content/uploads/2018/08/DC-motor-how-it-works.jpg?strip=all&lossy=1&w=699&ssl=1)
+
+
+
+
+
+
+
+
+
+### Servo motor
+
+![Fig[9]:servo motor](https://w3.siemens.com/mcms/mc-solutions/en/motors/motion-control-motors/simotics-s-servomotors/simotics-s-1ft7/PublishingImages/simotics-s-1ft7.jpg)
