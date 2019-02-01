@@ -185,8 +185,9 @@ This is another simple method of drawing rangoli. In this technique a netted ins
 ## **Preface on the components used**
 ***
 ### DC motor
+***
+![Fig[14]:working of dc motor](https://s.hswstatic.com/gif/motor.gif)
 
-![Fig[9]: working of dc motor](https://www-magneticinnovations-com.exactdn.com/wp-content/uploads/2018/08/DC-motor-how-it-works.jpg?strip=all&lossy=1&w=699&ssl=1)
 
 It is a type of brushed electromrotor, which consists of two parts a stator and a rotor. The rotor is covered by a permanent magnet(PMDC){which is placed in a appropriate positions} or electromagnetic windings(SWDC){where the rotor is wound across numerous windings}and they are located putside the motor.
 The rotor or the armature is located inside.The rotor contains coil windings which when are supplied DC to them produce magnetic field. The rotataion is caused due to the fact that the rotor is attrscted by the opposite poles while the stator stays intact to the same position
