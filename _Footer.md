@@ -28,7 +28,7 @@ Yotube,internet,books,journals,DIY's,and some particular online sites
 _![Fig[2]: mechanisms of the movable body support](http://archive.fabacademy.org/2016/fablabvigyanashram/teamWork/img/roller.jpg)_
 
 
-**Body an Frame of the X-Y plotter**
+### **Body an Frame of the X-Y plotter**
 ***
 ![X-Y plotter mechanism](http://archive.fabacademy.org/2016/fablabvigyanashram/teamWork/img/crossOver.png)
 
