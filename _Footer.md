@@ -25,6 +25,12 @@ Yotube,internet,books,journals,DIY's,and some particular online sites
 
 ![Fig[1]:The rangavalli machine](http://archive.fabacademy.org/2016/fablabvigyanashram/teamWork/img/mainFrame.jpg)
 
+_![Fig[2]: mechanisms of the movable body support](http://archive.fabacademy.org/2016/fablabvigyanashram/teamWork/img/roller.jpg)_
+
+
+**Body an Frame of the X-Y plotter**
+***
+![X-Y plotter mechanism](http://archive.fabacademy.org/2016/fablabvigyanashram/teamWork/img/crossOver.png)
 
 
 
