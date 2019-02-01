@@ -149,6 +149,16 @@ Low cost, home and small business CNCs require at least one software package to 
 
 XY-Plotter is a mini Computer Numerical Control (CNC) machine. XY-Plotter is a drawing robot based on make block platform, precision is 0.005mm, working area is 310mm × 390mm.In this project, specifications of a simple prototype XY- Plotter is achieved by drawing the figure, by writing the desired text with a theoretical resolution 0.005mm and maximum feed rate 50mm/minutes. If we want to use the XY- Plotter, we first open the Croal Draw Software. Next, we write desired text or plot the figure which we want to design and then save as dxf.file. Second, we open the Lazy CAM Software and .dxf file from Coral Draw is inserted to Lazy CAM Software to produce G Code. XY- Plotter is actually run with Mach3 Software using the G Code. We already use the .dxf and .dwf file type that changing G Code. Finally, the desired output is achieved and we can see it on the drawing paper.
 
+Abriged from the journal of,
+Author: Mya Thandar Kyu & War War Htun
+Article Title:International Journal of Science, Engineering and Technology Research (IJSETR)
+Source title:science
+Volume and issue:  Volume 7, Issue 7
+publication date: july,2018
+page no: 507-511
+
+reference:  http://ijsetr.org/wp-content/uploads/2018/07/IJSETR-VOL-7-ISSUE-7-507-511.pdf 
+
 
 
 ## manual or direct solutions
