@@ -91,6 +91,7 @@ This is another simple method of drawing rangoli. In this technique a netted ins
 
 ![Fig[9]:servo motor](https://w3.siemens.com/mcms/mc-solutions/en/motors/motion-control-motors/simotics-s-servomotors/simotics-s-1ft7/PublishingImages/simotics-s-1ft7.jpg)
 
+
 The servo motors are the widely used speed drives due to their exceptional functions which include high accuracy positioning ,quick reversing and exceptional performance.
 
 **working of servo motors**:
@@ -105,4 +106,6 @@ A servo has three motors a black wire connected to ground, a white/yellow wire c
 
 
 ![Fig[11]:Stepper motor](https://dzevsq2emy08i.cloudfront.net/paperclip/technology_image_uploaded_images/23983/default/Nema%2023%20Redo.jpg?1372864476)
+
+stepper motor due to its ability to make precise movements finds application in almost everything 
 
