@@ -191,3 +191,13 @@ This is another simple method of drawing rangoli. In this technique a netted ins
 
 It is a type of brushed electromrotor, which consists of two parts a stator and a rotor. The rotor is covered by a permanent magnet(PMDC){which is placed in a appropriate positions} or electromagnetic windings(SWDC){where the rotor is wound across numerous windings}and they are located putside the motor.
 The rotor or the armature is located inside.The rotor contains coil windings which when are supplied DC to them produce magnetic field. The rotataion is caused due to the fact that the rotor is attrscted by the opposite poles while the stator stays intact to the same position
+
+### Servo motor
+***
+
+The servo motor is most commonly used for high technology devices in the industrial application like automation technology. It is a self contained electrical device, that rotate parts of a machine with high efficiency and great precision. The output shaft of this motor can be moved to a particular angle. Servo motors are mainly used in home electronics, toys, cars, airplanes, etc.This article discusses about what is a servo motor, servo motor working, servo motor types and its applications.
+
+![](https://www.rchelicopterfun.com/images/xFutaba-Brushless-Servo-300pics.jpg.pagespeed.ic.AggH9x9Hv1.jpg)
+
+
+A unique design for servo motors are proposed in controlling the robotics and for control applications. They are basically used to adjust the speed control at high torques and accurate positioning. Parts required are motor position sensor and a highly developed controller. These motors can be categorized according the servo motor controlled by servomechanism. If DC motor is controlled using this mechanism, then it is named as a DC servo motor. Servo motors are available in power ratings from fraction of a watt to 100 watts.The rotor of a servo motor is designed longer in length and smaller in diameter so that it has low inertia.
