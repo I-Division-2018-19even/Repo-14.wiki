@@ -107,5 +107,5 @@ A servo has three motors a black wire connected to ground, a white/yellow wire c
 
 ![Fig[11]:Stepper motor](https://dzevsq2emy08i.cloudfront.net/paperclip/technology_image_uploaded_images/23983/default/Nema%2023%20Redo.jpg?1372864476)
 
-stepper motor due to its ability to make precise movements finds application in almost everything 
+stepper motor due to its ability to make precise movements finds application in almost everything. The stepper motor is a brushless motor that rotates in steps as it can be moved a precise position without a feedback sensor.T
 
