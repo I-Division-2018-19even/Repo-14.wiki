@@ -80,7 +80,6 @@ https://youtu.be/pk3Up3YNx2M  [1*]
 
 ### The rangoli drawing BOT
 
-![](]fig[7![](https://user-images.githubusercontent.com/46932559/52137787-6e961400-2671-11e9-9da8-437bafc0fb27.png))
 
 This simple looking cute little robot consists of various complex mechanisms to draw the rangoli,this bot takes images from the computer and executes the run-line code and the sends the encoded photo to the bot.The bot uses GPS technology for movement and proper alignment.The robot has a camera installed,which constantly clicks the photos and sends them to the computer,wherein these images are processed and the robot is guided.The bot uses servo moters and vibrators to pour the ragoli.
 
