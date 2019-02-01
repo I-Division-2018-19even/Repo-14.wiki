@@ -233,3 +233,12 @@ IR (infrared) sensors detect infrared light. The IR light is transformed into an
 ![](https://electricalfundablog.com/wp-content/uploads/2018/09/How-Infrared-Sensor-Works_thumb.png)
 
 Infrared is light that has a wavelength longer than visible red light. The ranges of infrared include near infrared, mid infrared and far infrared, spanning wavelengths from about 710 nanometers (near infrared) to 100 micrometers (far infrared).
+
+### Breadboard
+***
+A breadboard is a simple device designed to let you create circuits without the need for soldering. They come in various sizes, and the design can vary
+
+![](https://www.engineersgarage.com/sites/default/files/wysiwyg_imageupload/1/Breadboard-1_0.jpg)
+
+ Basically, a bread board is an array of conductive metal clips encased in a box made of white ABS plastic, where each clip is insulated with another clips. There are a number of holes on the plastic box, arranged in a particular fashion. A typical bread board layout consists of two types of region also called strips. Bus strips and socket strips. Bus strips are usually used to provide power supply to the circuit. It consists of two columns, one for power voltage and other for ground.
+Socket strips are used to hold most of the components in a circuit. Generally it consists of two sections each with 5 rows and 64 columns. Every column is electrically connected from inside.
