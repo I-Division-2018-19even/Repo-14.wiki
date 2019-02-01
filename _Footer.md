@@ -256,3 +256,6 @@ The each channel in the module has three connections named NC, COM, and
 NO. Depending on the input signal trigger mode, the jumper cap can be placed at high 
 level effective mode which ‘closes’ the normally open (NO) switch at high level input and
 at low level effective mode which operates the same but at low level input.
+
+## Cost estimation
+The costestimation to the existing solution is 4500-5000 INR
