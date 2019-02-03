@@ -307,8 +307,8 @@ fig[21]:https://core-electronics.com.au/media/catalog/product/cache/1/image/650x
 
 **references(DIY's)**
 
-The Rangavalli:http:Nozel of rangoli drawing machine Retrived 
-from, //archive.fabacademy.org/2016/fablabvigyanashram/teamWork/machine.html
+The Rangavalli:Nozel of rangoli drawing machine Retrived 
+from, http://archive.fabacademy.org/2016/fablabvigyanashram/teamWork/machine.html
 
 The Rangoli drawing BOT:https://www.youtube.com/watch?v=W8Rcg6lYPcU
 
