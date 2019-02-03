@@ -257,5 +257,12 @@ NO. Depending on the input signal trigger mode, the jumper cap can be placed at 
 level effective mode which ‘closes’ the normally open (NO) switch at high level input and
 at low level effective mode which operates the same but at low level input.
 
+
 ## Cost estimation
-The costestimation to the existing solution is 4500-5000 INR
+The cost estimation to the existing solution is 4500-5000 INR
+
+### **Bibilography**
+***
+fig[1]:http://archive.fabacademy.org/2016/fablabvigyanashram/teamWork/img/mainFrame.jpg
+fig[2]:http://archive.fabacademy.org/2016/fablabvigyanashram/teamWork/img/roller.jpg
+fig[3]:http://archive.fabacademy.org/2016/fablabvigyanashram/teamWork/img/crossOver.png
