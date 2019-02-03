@@ -96,7 +96,7 @@ reference:https://www.youtube.com/watch?v=W8Rcg6lYPcU
 
 This robot uses the MATLAB software to print the image.The image to be printed is given to the machine through MATLAB,which converts the colour image into a binary imag(the binary image consists of 1's and 0's)and is sent to the robot. After getting all the required data the robot starts drawing the image pixel by pixel.
 
-reference:https://www.youtube.com/watch?v=NW10pB-EoFg
+reference:https://www.youtube.com/watch?v=urSn8x7NfRU
 
 ## **X-Y plotter mechanism**
 ***
@@ -304,4 +304,18 @@ fig[19]:https://electricalfundablog.com/wp-content/uploads/2018/09/How-Infrared-
 fig[20]:https://www.engineersgarage.com/sites/default/files/wysiwyg_imageupload/1/Breadboard-1_0.jpg
 
 fig[21]:https://core-electronics.com.au/media/catalog/product/cache/1/image/650x650/fe1bcd18654db18f328c2faaaf3c690a/d/e/device17_1000.jpg
+
+**references(DIY's)**
+
+The Rangavalli:http:Nozel of rangoli drawing machine Retrived 
+from,//archive.fabacademy.org/2016/fablabvigyanashram/teamWork/machine.html
+
+The Rangoli drawing BOT:https://www.youtube.com/watch?v=W8Rcg6lYPcU
+
+The Ragoli Robot:https://www.youtube.com/watch?v=urSn8x7NfRU
+
+**Journals**
+
+
+
 
