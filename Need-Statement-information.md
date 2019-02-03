@@ -14,4 +14,21 @@
 |12.|how much amount of rangoli do you want the rangoli to store|identify function|
 |13.|should the machine be portable|identify function|
 |14.|should the machine be able to indicate the process completion|identify function|
-|15.|what is the durtion upto which you want the machine to work|identify function|
+|15.|what is the durtaion upto which you want the machine to work|identify function|
+|16.|should the machine be able to take images from the computer|identify function|
+
+
+
+|Sl.no|observation and from literary survey|Requirement| 
+|-----|------------------------------------|-----------|
+|1.|based on weight the machine must be portable|the machine weight must not exceed 1.5-2.5kgs|
+|2.|the machine must be durable|machine must work for continuously for 3 long hours|
+|3.|based on the cost it must be affordable to the client|the cost of the machine should not exceed 4000 rupees|
+|4.|based on working it should not spill any dirt|the machine must complete the drawing without spilling too much of rangoli|
+|5.|based on time taken to complete one rangoli|the machine must be able to complete the drawing in less than 10 mins|
+|6.|based on the ability to store rangoli|the machine must be able to store enough rangoli to draw two drawings|
+|7.|based on the ability of the machine to indicate the process compltion|it should be able to produce a buzz sound after drawing a rangoli|
+|8.|based on the abilty of the machine to take images from the laptop|it should be a CNC machine|
+
+|9.|based on the size of drawing the machine must be produce|the machine must be able to make a 20*20 cms drawing|
+     
