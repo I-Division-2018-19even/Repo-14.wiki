@@ -264,13 +264,19 @@ The cost estimation to the existing solution is 4500-5000 INR
 ### **Bibilography**
 ***
 fig[1]:http://archive.fabacademy.org/2016/fablabvigyanashram/teamWork/img/mainFrame.jpg
+
 fig[2]:http://archive.fabacademy.org/2016/fablabvigyanashram/teamWork/img/roller.jpg
+
 fig[3]:http://archive.fabacademy.org/2016/fablabvigyanashram/teamWork/img/crossOver.png
+
 fig[4]:http://archive.fabacademy.org/2016/fablabvigyanashram/teamWork/img/3dModel.jpg
+
 fig[5]:http://archive.fabacademy.org/2016/fablabvigyanashram/teamWork/img/Rambo-conn-all.jpg
 
 fig[6]:https://user-images.githubusercontent.com/46932559/52137787-6e961400-2671-11e9-9da8-437bafc0fb27.png
+
 fig[7]:https://user-images.githubusercontent.com/46932559/52138340-e0bb2880-2672-11e9-95ec-f040fe374c4b.png
+
 fig[8]:https://www.stemfinity.com/image/cache/catalog/Makeblock/Makeblock-XY-PlotterRobotKitv2.0-withElectronics-2-500x554.jpg
 
 fig[9]:https://user-images.githubusercontent.com/46932559/52136943-52917300-266f-11e9-8ee5-d27b6703391b.png
@@ -280,15 +286,22 @@ fig[10]:https://user-images.githubusercontent.com/46932559/52137162-f713b500-266
 fig[11]:https://user-images.githubusercontent.com/46932559/52137495-afd9f400-2670-11e9-9495-d8d07005d4de.png
 
 fig[12]:https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQeBj7QuTqe0TmpA1DAMcxOp4UXfAX3f6-1QM0EQ9-V9-si_g6J
+
 fig[13]:http://www.rangoliworld.org/images/flour_regulator.jpg
 
 fig[14]:http://www.rangoliworld.org/images/rangoli-instrument-collection.jpg
 
 fig[15]:https://s.hswstatic.com/gif/motor.gif
+
 fig[16]:https://www.rchelicopterfun.com/images/xFutaba-Brushless-Servo-300pics.jpg.pagespeed.ic.AggH9x9Hv1.jpg
+
 fig[17]:https://www.orientalmotor.com/images/stepper-motors/stepper-motor-structural-diagram.jpg
+
 fig[18]:https://cdn.instructables.com/FSP/5X55/GE7L4I4O/FSP5X55GE7L4I4O.LARGE.jpg?auto=webp&crop=3:2
+
 fig[19]:https://electricalfundablog.com/wp-content/uploads/2018/09/How-Infrared-Sensor-Works_thumb.png
+
 fig[20]:https://www.engineersgarage.com/sites/default/files/wysiwyg_imageupload/1/Breadboard-1_0.jpg
+
 fig[21]:https://core-electronics.com.au/media/catalog/product/cache/1/image/650x650/fe1bcd18654db18f328c2faaaf3c690a/d/e/device17_1000.jpg
 
