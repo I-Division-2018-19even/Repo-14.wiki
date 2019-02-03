@@ -266,3 +266,9 @@ The cost estimation to the existing solution is 4500-5000 INR
 fig[1]:http://archive.fabacademy.org/2016/fablabvigyanashram/teamWork/img/mainFrame.jpg
 fig[2]:http://archive.fabacademy.org/2016/fablabvigyanashram/teamWork/img/roller.jpg
 fig[3]:http://archive.fabacademy.org/2016/fablabvigyanashram/teamWork/img/crossOver.png
+fig[4]:http://archive.fabacademy.org/2016/fablabvigyanashram/teamWork/img/3dModel.jpg
+fig[5]:http://archive.fabacademy.org/2016/fablabvigyanashram/teamWork/img/Rambo-conn-all.jpg
+fig[6]:https://user-images.githubusercontent.com/46932559/52137787-6e961400-2671-11e9-9da8-437bafc0fb27.png
+fig[7]:https://user-images.githubusercontent.com/46932559/52138340-e0bb2880-2672-11e9-95ec-f040fe374c4b.png
+fig[8]:https://www.stemfinity.com/image/cache/catalog/Makeblock/Makeblock-XY-PlotterRobotKitv2.0-withElectronics-2-500x554.jpg
+fig[9]:
