@@ -15,7 +15,7 @@
 |13.|should the machine be portable|identify function|
 |14.|should the machine be able to indicate the process completion|identify function|
 |15.|what is the durtaion upto which you want the machine to work|identify function|
-|16.|should the machine be able to take images from the computer|identify function|
+|16.|should the machine be able to take images from the computer|identify objective|
 
 
 
@@ -29,6 +29,8 @@
 |6.|based on the ability to store rangoli|the machine must be able to store enough rangoli to draw two drawings|
 |7.|based on the ability of the machine to indicate the process compltion|it should be able to produce a buzz sound after drawing a rangoli|
 |8.|based on the abilty of the machine to take images from the laptop|it should be a CNC machine|
-
 |9.|based on the size of drawing the machine must be produce|the machine must be able to make a 20*20 cms drawing|
+|10.|based on the mode of working|the machine should be automatic|
+
+
      
