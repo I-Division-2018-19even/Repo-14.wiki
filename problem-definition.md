@@ -9,7 +9,7 @@
 |5.|should the machine able to take images from laptop|identify objective|yes|
 |6.|what should be the cost of the machine|identify constraint|it should not exceed 4000 rupees|
 |7.|what should be the dimensions of the machine|identify constraint|the machine shoud be able to fit in 2X2 inch|
-|8.|should the machine be handy|identify constraint|yes i shpuld be able to carry it easily|
+|8.|should the machine be handy|identify constraint|yes I should be able to carry it easily|
 |9.|what should be the weight of the machine|identify constraint|maximum 2.5kgs|
 |10.|there should not be any spillage or wastage of the rangoli|identify constraint|no I wnt it as much efficient as possible|
 |11.|should the machine be able to store rangoli|identify function|yes it should be able to store two different rangolis at a time|
