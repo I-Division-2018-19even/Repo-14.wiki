@@ -73,23 +73,24 @@ Need statement:A boy in an upcoming Rangoli competition wants to show his talent
 **Given need statement**
 A boy in an upcoming Rangoli competition wants to show his talent of creating rangoli with a robot
 
-**1.3 Identifying constraints**
-Cost of the machine should not exceed 4000 rupees
-The bot should be portable
-The dimensions of the bot should be 20*20 feet
-The bot should prepare Rangoli without and wastage or spillage
-The machine should weigh less than 2.5 kgs
-
-**Version 1.1**
-A boy in an upcoming Rangoli competition wants to show his talent of creating a rangoli with a robot, he wants the bot to cost around 4000 rupees, he wants the bot to be portable,and the size of it should not exceed 20*20 feet. He wants the bot to prepare the rangoli without any spillage or wastage and also wants the bot to weigh less than 2.5kg
-
-**1.4 Identifying objectives **
+**1.3 Identifying objectives **
 
 Machine should be able to draw various designs
 Machine should be able to print different designs
 Machine must be able to take designs from computer
 The machine must prepare a 20X20 cms
 The machine must be able to complete a drawing in 10-15 mins
+
+**Version 1.1**
+A boy in an upcoming Rangoli competition wants to show his talent of creating a rangoli with a robot, he wants the bot to cost around 4000 rupees, he wants the bot to be portable,and the size of it should not exceed 20*20 feet. He wants the bot to prepare the rangoli without any spillage or wastage and also wants the bot to weigh less than 2.5kg
+
+
+**1.4 Identifying constraints**
+Cost of the machine should not exceed 4000 rupees
+The bot should be portable
+The dimensions of the bot should be 20*20 feet
+The bot should prepare Rangoli without and wastage or spillage
+The machine should weigh less than 2.5 kgs
  
 **Version 1.2**
 A boy in an upcoming Rangoli competition wants to show his talent of creating a rangoli with a robot, he wants the bot to cost around 4000 rupees, he wants the bot to be portable,and the size of it should not exceed 20*20 feet. he wants the bot to prepare the rangoli without any spillage or wastage and also wants the bot to weigh less than 2.5kg. The machine must be able to print different designs using different colors. The machine must be able to take images from computer and draw a 20 X 20 cm image.he wants the machine to complete the drawing in 10-15 mins
