@@ -67,7 +67,7 @@ Need statement:A boy in an upcoming Rangoli competition wants to show his talent
 
 ## Objective Rank List
 1. Versatile
-2. Cost Effective and Portable
+2. Cost Effective a
 3. No. of colors and Storage
 
 **Given need statement**
