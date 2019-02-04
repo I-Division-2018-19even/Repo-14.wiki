@@ -80,8 +80,6 @@ A boy in an upcoming Rangoli competition wants to show his talent of creating ra
 
 Machine should be able to draw various designs
 
-Machine should be able to print different colours
-
 Machine must be able to take designs from computer
 
 The machine must prepare a 20X20 cms design
@@ -105,6 +103,8 @@ The dimensions of the bot should be 40X50 cms
 the bot must prepare a design within 10 mins
 
 The machine should weigh less than 2.5 kgs
+
+The machine must be able to print different colors
  
 **Version 1.2**
 A boy in an upcoming Rangoli competition wants to show his talent of creating a rangoli with a robot, he wants the bot to cost around 4000 rupees, he wants the bot to be portable,and the size of the drawing machine should be 40x50 cms. he wants the bot to draw the rangoli without any spillage or wastage and also wants the bot to weigh less than 2.5kg. The machine must be able to print different designs using different colors. The machine must be able to take images from computer and draw a 20 X 20 cm image.he wants the machine to complete the drawing within 10 mins
