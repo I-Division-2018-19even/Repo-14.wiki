@@ -63,7 +63,7 @@ Need statement:A boy in an upcoming Rangoli competition wants to show his talent
 |**Goals** |**versatile** |**different colors** |**portable** |**storage**|score|
 |----------|--------------|---------------------|-------------|-----------|-----|
 |**Versatile**|***| 1 | 1 | 1 | 3 |
-|**different coolours**|0 | 1 |*** | 0| 1 |
+|**different colours**|0 | ***|1| 0| 1 |
 |**Portable**| 0 | 1 |*** | 1 | 2 |
 |**Storage**|0 | 1 | 0| ***| 1 |
 
