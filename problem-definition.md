@@ -1,3 +1,10 @@
+**Client**:Sanjeev kavale
+**team members**:Avinash Reddy t 
+                 Chirantan Gaekwad
+                 Darshan shettar
+                 Deavatha Naga Puneeth
+Need statement:A boy in an upcoming Rangoli competition wants to show his talent of creating rangoli with a robot
+
 
 ***
 |Sl.No|Questions to be asked|this question helps the designer to|answers|
