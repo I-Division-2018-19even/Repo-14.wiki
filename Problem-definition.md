@@ -38,17 +38,17 @@ Need statement:A boy in an upcoming Rangoli competition wants to show his talent
 
 |Sl.no|observation and from literary survey|Requirement| 
 |-----|------------------------------------|-----------|
-|1.|Based on weight the machine must be portable|the machine weight must not exceed 1.5-2.5kgs|
-|2.|The machine must be durable|machine must work for continuously for 3 long hours|
-|3.|Based on the cost it must be affordable to the client|the cost of the machine should not exceed 4000 rupees|
-|4.|Based on working it should not spill any dirt|the machine must complete the drawing without spilling too much of rangoli|
-|5.|Based on time taken to complete one rangoli|the machine must be able to complete the drawing in less than 10 mins|
-|6.|Based on the ability to store rangoli|the machine must be able to store enough rangoli to draw two drawings|
-|7.|Based on the ability of the machine to indicate the process compltion|it should be able to produce a buzz sound after drawing a rangoli|
-|8.|Based on the abilty of the machine to take images from the laptop|it should be a CNC machine|
-|9.|Based on the size of drawing the machine must be produce|the machine must be able to make a 20X20 cms drawing|
-|10.|Based on the mode of working|the machine should be automatic|
-|11.|What should be the size of the machine|it should be of the dimensions such that it occupies a space of 2X2 feet |
+|1.|Based on weight the machine must be portable|The machine weight must not exceed 1.5-2.5kgs|
+|2.|The machine must be durable|Machine must work for continuously for 3 long hours|
+|3.|Based on the cost it must be affordable to the client|The cost of the machine should not exceed 4000 rupees|
+|4.|Based on working it should not spill any dirt|The machine must complete the drawing without spilling too much of rangoli|
+|5.|Based on time taken to complete one rangoli|The machine must be able to complete the drawing in less than 10 mins|
+|6.|Based on the ability to store rangoli|The machine must be able to store enough rangoli to draw two drawings|
+|7.|Based on the ability of the machine to indicate the process compltion|It should be able to produce a buzz sound after drawing a rangoli|
+|8.|Based on the abilty of the machine to take images from the laptop|It should be a CNC machine|
+|9.|Based on the size of drawing the machine must be produce|The machine must be able to make a 20X20 cms drawing|
+|10.|Based on the mode of working|The machine should be automatic|
+|11.|What should be the size of the machine|It should be of the dimensions such that it occupies a space of 2X2 feet |
 
 ## List of the objectives
 1.The machine should be able to different types of designs(versatile)
