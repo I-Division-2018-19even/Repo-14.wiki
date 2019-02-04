@@ -1,7 +1,7 @@
 **Client**:
              Sanjeev kavale
 
-**team members**: 
+**Team members**: 
                 
                  Avinash Reddy T
  
@@ -9,7 +9,7 @@
 
                  Darshan shettar
 
-                 Deavatha Naga Puneeth
+                 Devatha Naga Puneeth
 
 Need statement:A boy in an upcoming Rangoli competition wants to show his talent of creating rangoli with a robot
 
@@ -38,19 +38,19 @@ Need statement:A boy in an upcoming Rangoli competition wants to show his talent
 
 |Sl.no|observation and from literary survey|Requirement| 
 |-----|------------------------------------|-----------|
-|1.|based on weight the machine must be portable|the machine weight must not exceed 1.5-2.5kgs|
-|2.|the machine must be durable|machine must work for continuously for 3 long hours|
-|3.|based on the cost it must be affordable to the client|the cost of the machine should not exceed 4000 rupees|
-|4.|based on working it should not spill any dirt|the machine must complete the drawing without spilling too much of rangoli|
-|5.|based on time taken to complete one rangoli|the machine must be able to complete the drawing in less than 10 mins|
-|6.|based on the ability to store rangoli|the machine must be able to store enough rangoli to draw two drawings|
-|7.|based on the ability of the machine to indicate the process compltion|it should be able to produce a buzz sound after drawing a rangoli|
-|8.|based on the abilty of the machine to take images from the laptop|it should be a CNC machine|
-|9.|based on the size of drawing the machine must be produce|the machine must be able to make a 20X20 cms drawing|
-|10.|based on the mode of working|the machine should be automatic|
-|11.|what should be the size of the machine|it should be of the dimensions such that it occupies a space of 2X2 feet |
+|1.|Based on weight the machine must be portable|the machine weight must not exceed 1.5-2.5kgs|
+|2.|The machine must be durable|machine must work for continuously for 3 long hours|
+|3.|Based on the cost it must be affordable to the client|the cost of the machine should not exceed 4000 rupees|
+|4.|Based on working it should not spill any dirt|the machine must complete the drawing without spilling too much of rangoli|
+|5.|Based on time taken to complete one rangoli|the machine must be able to complete the drawing in less than 10 mins|
+|6.|Based on the ability to store rangoli|the machine must be able to store enough rangoli to draw two drawings|
+|7.|Based on the ability of the machine to indicate the process compltion|it should be able to produce a buzz sound after drawing a rangoli|
+|8.|Based on the abilty of the machine to take images from the laptop|it should be a CNC machine|
+|9.|Based on the size of drawing the machine must be produce|the machine must be able to make a 20X20 cms drawing|
+|10.|Based on the mode of working|the machine should be automatic|
+|11.|What should be the size of the machine|it should be of the dimensions such that it occupies a space of 2X2 feet |
 
-## list of the objects
+## List of the objectives
 1.The machine should be able to different types of designs(versatile)
 2.The machine should be able to print different colors
 3.It should be portable
@@ -59,11 +59,11 @@ Need statement:A boy in an upcoming Rangoli competition wants to show his talent
 
 |**Goals** |**versatile** |**cost effective** |**no. of colours** |**portable** |**storage**|score|
 |----------|--------------|---------------------|-------------|------------|------------------|-----|
-|**versatile**|***| 1 | 1 | 1 |1| 4 |
+|**Versatile**|***| 1 | 1 | 1 |1| 4 |
 |**Cost effective**|0 | *** | 0 | 1|  1| 2 |
-|**no. of colours**|0 | 1 |*** | 0|  0| 1 |
-|**portable**| 0 | 0 | 1 |*** | 1 | 2 |
-|**storage**|0 | 0 | 1 | 0| ***| 1 |
+|**No. of colours**|0 | 1 |*** | 0|  0| 1 |
+|**Portable**| 0 | 0 | 1 |*** | 1 | 2 |
+|**Storage**|0 | 0 | 1 | 0| ***| 1 |
 
 ## Objective Rank List
 1. Versatile
@@ -74,32 +74,32 @@ Need statement:A boy in an upcoming Rangoli competition wants to show his talent
 A boy in an upcoming Rangoli competition wants to show his talent of creating rangoli with a robot
 
 **1.3 Identifying constraints**
-cost of the machine should not exceed 4000 rupees
-the bot should be portable
-the dimensions of the bot should be 20*20 feet
-the bot should prepare Rangoli without and wastage or spillage
-the machine should weigh less than 2.5 kgs
+Cost of the machine should not exceed 4000 rupees
+The bot should be portable
+The dimensions of the bot should be 20*20 feet
+The bot should prepare Rangoli without and wastage or spillage
+The machine should weigh less than 2.5 kgs
 
 **Version 1.1**
-a boy in an upcoming Rangoli competition wants to show his talent of creating a rangoli with a robot, e wants the bot to cost around 4000 rupees, he wants the bot to be portable,and the size of it should not exceed 20*20 feet. he wants the bot to prepare the rangoli without any spillage or wastage and also wants the bot to weigh less than 2.5kg
+A boy in an upcoming Rangoli competition wants to show his talent of creating a rangoli with a robot, he wants the bot to cost around 4000 rupees, he wants the bot to be portable,and the size of it should not exceed 20*20 feet. He wants the bot to prepare the rangoli without any spillage or wastage and also wants the bot to weigh less than 2.5kg
 
 **1.4 Identifying objectives **
 
-machine should be able to draw various designs
-machine should be able to print different designs
-machine must be able to take designs from computer
-the machine must prepare a 20X20 cms
-the machine must be able to complete a drawing in 10-15 mins
+Machine should be able to draw various designs
+Machine should be able to print different designs
+Machine must be able to take designs from computer
+The machine must prepare a 20X20 cms
+The machine must be able to complete a drawing in 10-15 mins
  
 **Version 1.2**
-a boy in an upcoming Rangoli competition wants to show his talent of creating a rangoli with a robot, e wants the bot to cost around 4000 rupees, he wants the bot to be portable,and the size of it should not exceed 20*20 feet. he wants the bot to prepare the rangoli without any spillage or wastage and also wants the bot to weigh less than 2.5kg. The machine must be able to print different designs using different colors. The machine must be able to take images from computer and draw a 20 X 20 cm image.he wants the machine to complete the drawing in 10-15 mins
+A boy in an upcoming Rangoli competition wants to show his talent of creating a rangoli with a robot, e wants the bot to cost around 4000 rupees, he wants the bot to be portable,and the size of it should not exceed 20*20 feet. he wants the bot to prepare the rangoli without any spillage or wastage and also wants the bot to weigh less than 2.5kg. The machine must be able to print different designs using different colors. The machine must be able to take images from computer and draw a 20 X 20 cm image.he wants the machine to complete the drawing in 10-15 mins
 
-**1.5 identifying functions** 
+**1.5 Identifying functions** 
 
-the machine must produce a buzz noise after the process completion
-the machine must be able to store enough rangoli to complete two drawings
-the machine must be able to work for 3 hours continuously
-once filled with rangoli the machine should be able to print at least two design
+The machine must produce a buzz noise after the process completion
+The machine must be able to store enough rangoli to complete two drawings
+The machine must be able to work for 3 hours continuously
+Once filled with rangoli the machine should be able to print at least two design
 
 **Version 1.3**
 
