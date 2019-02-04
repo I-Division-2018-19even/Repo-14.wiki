@@ -67,8 +67,9 @@ Need statement:A boy in an upcoming Rangoli competition wants to show his talent
 
 ## Objective Rank List
 1. Versatile
-2. Cost Effective a
-3. No. of colors and Storage
+2. Portable
+3. Different colors 
+4. Storage 
 
 **Given need statement**
 A boy in an upcoming Rangoli competition wants to show his talent of creating rangoli with a robot
@@ -77,16 +78,16 @@ A boy in an upcoming Rangoli competition wants to show his talent of creating ra
 
 Machine should be able to draw various designs
 
-Machine should be able to print different designs
+Machine should be able to print different colours
 
 Machine must be able to take designs from computer
 
-The machine must prepare a 20X20 cms drawing
+The machine must prepare a 20X20 cms design
 
-The bot should portable
+The bot should be portable
 
 **Version 1.1**
-A boy in an upcoming Rangoli competition wants to show his talent of creating a rangoli with a robot, he wants the bot to cost around 4000 rupees, he wants the bot to be portable,and the size of the drawing should be 20*20 cms. He wants the bot to prepare the rangoli without any spillage or wastage and also wants the bot to be portable.
+A boy in an upcoming Rangoli competition wants to show his talent of creating a rangoli with a robot, he wants the bot to cost around 4000 rupees, he wants the bot to be portable,and the size of the design should be 20*20 cms. He wants the bot to prepare the rangoli without any spillage or wastage and also wants the bot to be portable.
 
 
 ** **Identifying constraints****
@@ -95,7 +96,7 @@ Cost of the machine should not exceed 4000 rupees
 
 The dimensions of the bot should be 40X50 cms 
 
-the bot must prepare a drawing within 10 mins
+the bot must prepare a design within 10 mins
 
 The machine should weigh less than 2.5 kgs
  
@@ -114,4 +115,4 @@ Once filled with rangoli the machine should be able to print at least two design
 
 **Version 1.3**
 
- A boy in an upcoming Rangoli competition wants to show his talent of creating a rangoli with a robot, he wants the bot to cost around 4000 rupees, he wants the bot to be portable,and the size of rangoli drawing machine should not exceed 50x40 cms. He wants the bot to prepare the rangoli without any spillage or wastage and also wants the bot to weigh less than 2.5kg. The machine must be able to print different designs using different colors. The machine must be able to take images from computer and draw a 20x20 cm image.he wants the machine to complete the drawing in 10-15 mins. the machine must indicate the process completion.it should also be able to store enough rangoli to draw two rangolis. He wants the machine to work for three hours. The container for storing must be big enough to store rangoli,required for drawing two rangolis.
+ A boy in an upcoming Rangoli competition wants to show his talent of creating a rangoli with a robot, he wants the bot to cost around 4000 rupees, he wants the bot to be portable,and the size of rangoli drawing machine should not exceed 40x50 cms. He wants the bot to prepare the rangoli without any spillage or wastage and also wants the bot to weigh less than 2.5kg. The machine must be able to print different designs using different colors. The machine must be able to take images from computer and draw a 20x20 cm image.he wants the machine to complete the drawing in 10-15 mins. the machine must indicate the process completion.it should also be able to store enough rangoli to draw two rangolis. He wants the machine to work for three hours. The container for storing must be big enough to store rangoli,required for drawing two rangolis.
