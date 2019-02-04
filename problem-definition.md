@@ -64,6 +64,7 @@ the machine should weigh less than 2.5 kgs
 a boy in an upcoming Rangoli competition wants to show his talent of creating a rangoli with a robot, e wants the bot to cost around 4000 rupees, he wants the bot to be portable,and the size of it should not exceed 20*20 feet. he wants the bot to prepare the rangoli without any spillage or wastage and also wants the bot to weigh less than 2.5kg
 
 **1.4 Identifying objectives **
+
 machine should be able to draw various designs
 machine should be able to print different designs
 machine must be able to take designs from computer
