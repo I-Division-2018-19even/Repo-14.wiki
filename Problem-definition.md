@@ -52,8 +52,11 @@ Need statement:A boy in an upcoming Rangoli competition wants to show his talent
 
 ## List of the objectives
 1.The machine should be able to different types of designs(versatile)
+
 2.The machine should be able to print different colors
+
 3.It should be portable
+
 4.It should be able to store 2 different colors enough to draw two drawings
 
 
