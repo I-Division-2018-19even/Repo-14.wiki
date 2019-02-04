@@ -17,21 +17,21 @@ Need statement:A boy in an upcoming Rangoli competition wants to show his talent
 ***
 |Sl.No|Questions to be asked|This question helps the designer to|Answers|
 |-----|---------------------|-----------------------------------|-------|
-|1.|Within how much time must it complete the rangoli.|identify objective|5 minutes max|
-|2.|How many designs must the machine print|identify objective|atleast 3 designs|
-|3.|How many colours should the machine be able to print|identify objective|atleast 3 colors|
-|4.|What is the size of the rangoli you want the machine to print|identify objective|20X20 cms|
-|5.|Should the machine able to take images from laptop|identify objective|yes|
-|6.|What should be the cost of the machine|identify constraint|it should not exceed 4000 rupees|
-|7.|What should be the dimensions of the machine|identify constraint|the machine should be able to fit in 2X2 inch|
+|1.|Within how much time must it complete the rangoli.|identify objective.|5 minutes max.|
+|2.|How many designs must the machine print.|identify objective.|atleast 3 designs.|
+|3.|How many colours should the machine be able to print.|identify objective.|atleast 3 colors.|
+|4.|What is the size of the rangoli you want the machine to print.|identify objective.|20X20 cms.|
+|5.|Should the machine able to take images from laptop.|identify objective.|yes.|
+|6.|What should be the cost of the machine.|identify constraint.|it should not exceed 4000 rupees.|
+|7.|What should be the dimensions of the machine.|identify constraint.|the machine should be able to fit in 2X2 inch.|
 |8.|Should the machine be handy|identify constraint|yes I should be able to carry it easily|
-|9.|What should be the weight of the machine|identify constraint|maximum 2.5kgs|
-|10.|There should not be any spillage or wastage of the rangoli|identify constraint|no I want it as much efficient as possible|
-|11.|Should the machine be able to store rangoli|identify function|yes it should be able to store two different rangolis at a time|
-|12.|How much amount of rangoli do you want the rangoli to store|identify function|it should be able to store rangoli required to draw two rangolis|
-|13.|Should the machine be portable|identify function|yes|
-|14.|Should the machine be able to indicate the process completion|identify function|yes i want it to make some kind of noise after process completion|
-|15.|What is the durtaion upto which you want the machine to work|identify function|i want it to work upto 3 hrs continuously|
+|9.|What should be the weight of the machine.|identify constraint.|maximum 2.5kgs.|
+|10.|There should not be any spillage or wastage of the rangoli.|identify constraint.|no I want it as much efficient as possible.|
+|11.|Should the machine be able to store rangoli.|identify function.|yes it should be able to store two different rangolis at a time.|
+|12.|How much amount of rangoli do you want the rangoli machine to store.|identify function.|it should be able to store rangoli required to draw two rangolis.|
+|13.|Should the machine be portable.|identify function.|yes.|
+|14.|Should the machine be able to indicate the process completion.|identify function.|yes i want it to make some kind of noise after process completion.|
+|15.|What is the durtaion upto which you want the machine to work.|identify function.|i want it to work upto 3 hrs continuously.|
 
 
 
