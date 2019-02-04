@@ -7,7 +7,7 @@
  
                  Chirantan Gayakwad
 
-                 Darshan shettar
+                 Darshan Shettar
 
                  Devatha Naga Puneeth
 
@@ -26,7 +26,7 @@ Need statement:A boy in an upcoming Rangoli competition wants to show his talent
 |7.|What should be the dimensions of the machine|identify constraint|the machine shoud be able to fit in 2X2 inch|
 |8.|Should the machine be handy|identify constraint|yes I should be able to carry it easily|
 |9.|What should be the weight of the machine|identify constraint|maximum 2.5kgs|
-|10.|There should not be any spillage or wastage of the rangoli|identify constraint|no I wnt it as much efficient as possible|
+|10.|There should not be any spillage or wastage of the rangoli|identify constraint|no I want it as much efficient as possible|
 |11.|Should the machine be able to store rangoli|identify function|yes it should be able to store two different rangolis at a time|
 |12.|How much amount of rangoli do you want the rangoli to store|identify function|it should be able to store rangoli required to draw two rangolis|
 |13.|Should the machine be portable|identify function|yes|
