@@ -86,6 +86,7 @@ A boy in an upcoming Rangoli competition wants to show his talent of creating a 
 
 
 ** **Identifying constraints****
+
 Cost of the machine should not exceed 4000 rupees
 The bot should be portable
 The dimensions of the bot should be 20*20 feet
