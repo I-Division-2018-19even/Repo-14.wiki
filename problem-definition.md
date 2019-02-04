@@ -42,12 +42,13 @@
 4.It should be able to store 2 different colors enough to draw two drawings
 5.It should be cost effective
 
-|**Goals** |**versatile** |**different colors** |**portable** |**storage** |**cost effective**|score|
+|**Goals** |**versatile** |**cost effective** |**no. of colours** |**portable** |**storage**|score|
 |----------|--------------|---------------------|-------------|------------|------------------|-----|
-|**versatile**| | | | | |
-|**different colors**| | | | | |
-|**portable**|. | | | | |
-|**storage**| | | | | |
+|**versatile**|***| 1 | 1 | 1 |1| 4 |
+|**Cost effective**|0 | *** | 0 | 1|  1| 2 |
+|**no. of colours**|0 | 1 |*** | 0|  0| 1 |
+|**portable**| 0 | 0 | 1 |*** | 1 | 2 |
+|**storage**|0 | 0 | 1 | 0| ***| 1 |
 
 
 **Version1.1**
@@ -82,4 +83,4 @@ the machine must be able to work for 3 hours cotinuously
 
 **Version 1.4**
 
-     a boy in an upcoming Rangoli competition wants to show his talent of creating a rangoli with a robot, e wants the bot to cost around 4000 rupees, he wants the bot to be portable,and the size of it should not exceed 20*20 feet. he wants the bot to prepare the rangoli without any spillage or wastage and also wants the bot to weigh less than 2.5kg. The machine must be able to print different designs using different colors. The machine must be able to take images from computer and draw a 20*20 cm image.he wants the machine to complete the drawing in 10-15 mins. the machine must indiate the process completion.it should also be able to store enough rangoli to draw two rangolis.he wants the machine to work for three hours. 
+ A boy in an upcoming Rangoli competition wants to show his talent of creating a rangoli with a robot, e wants the bot to cost around 4000 rupees, he wants the bot to be portable,and the size of it should not exceed 20*20 feet. he wants the bot to prepare the rangoli without any spillage or wastage and also wants the bot to weigh less than 2.5kg. The machine must be able to print different designs using different colors. The machine must be able to take images from computer and draw a 20*20 cm image.he wants the machine to complete the drawing in 10-15 mins. the machine must indiate the process completion.it should also be able to store enough rangoli to draw two rangolis. He wants the machine to work for three hours. 
