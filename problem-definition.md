@@ -50,6 +50,10 @@
 |**portable**| 0 | 0 | 1 |*** | 1 | 2 |
 |**storage**|0 | 0 | 1 | 0| ***| 1 |
 
+## Objective Rank List
+1. Versatile
+2. Cost Effective and Portable
+3. No. of colors and Storage
 
 **Version1.1**
 A boy in an upcoming Rangoli competition wants to show his talent of creating rangoli with a robot
