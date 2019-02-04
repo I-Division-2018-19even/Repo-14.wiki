@@ -1,8 +1,9 @@
 **Client**:Sanjeev kavale
 
-**team members**:Avinash Reddy t
+**team members**: 
+                 Avinash Reddy t
  
-                 Chirantan Gaekwad
+                 Chirantan Gayakwad
 
                  Darshan shettar
 
