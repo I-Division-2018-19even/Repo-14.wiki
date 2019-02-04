@@ -86,6 +86,10 @@ Machine must be able to take designs from computer
 
 The machine must prepare a 20X20 cms design
 
+The machine must be attractive
+
+The machine must be automatic
+ 
 The bot should be portable
 
 **Version 1.1**
