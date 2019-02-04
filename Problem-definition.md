@@ -15,7 +15,7 @@ Need statement:A boy in an upcoming Rangoli competition wants to show his talent
 
 
 ***
-|Sl.No|Questions to be asked|This question helps the designer to|answers|
+|Sl.No|Questions to be asked|This question helps the designer to|Answers|
 |-----|---------------------|-----------------------------------|-------|
 |1.|Within how much time must it complete the rangoli|identify objective|5 minutes max|
 |2.|How many designs must the machine print|identify objective|atleast 3 designs|
@@ -23,7 +23,7 @@ Need statement:A boy in an upcoming Rangoli competition wants to show his talent
 |4.|What is the size of the rangoli you want the machine to print|identify objective|20X20 cms|
 |5.|Should the machine able to take images from laptop|identify objective|yes|
 |6.|What should be the cost of the machine|identify constraint|it should not exceed 4000 rupees|
-|7.|What should be the dimensions of the machine|identify constraint|the machine shoud be able to fit in 2X2 inch|
+|7.|What should be the dimensions of the machine|identify constraint|the machine should be able to fit in 2X2 inch|
 |8.|Should the machine be handy|identify constraint|yes I should be able to carry it easily|
 |9.|What should be the weight of the machine|identify constraint|maximum 2.5kgs|
 |10.|There should not be any spillage or wastage of the rangoli|identify constraint|no I want it as much efficient as possible|
