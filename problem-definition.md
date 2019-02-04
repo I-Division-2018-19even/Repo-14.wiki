@@ -1,7 +1,8 @@
 **Client**:Sanjeev kavale
 
 **team members**: 
-                 Avinash Reddy t
+                
+                 Avinash Reddy T
  
                  Chirantan Gayakwad
 
