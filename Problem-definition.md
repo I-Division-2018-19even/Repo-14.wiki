@@ -60,18 +60,18 @@ Need statement:A boy in an upcoming Rangoli competition wants to show his talent
 4.It should be able to store 2 different colors enough to draw two drawings
 
 
-|**Goals** |**versatile** |**different colors** |**portable** |**storage**|score|
+|**Goals** |**versatile** |**attractive** |**portable** |**automatic**|score|
 |----------|--------------|---------------------|-------------|-----------|-----|
 |**Versatile**|***| 1 | 1 | 1 | 3 |
-|**different colours**|0 | ***|1| 0| 1 |
+|**attractive**|0 | ***|1| 0| 1 |
 |**Portable**| 0 | 1 |*** | 1 | 2 |
-|**Storage**|0 | 1 | 0| ***| 1 |
+|**automatic**|0 | 1 | 0| ***| 1 |
 
 ## Objective Rank List
 1. Versatile
 2. Portable
-3. Different colors 
-4. Storage 
+3. Attractive 
+4. Automatic
 
 **Given need statement**
 A boy in an upcoming Rangoli competition wants to show his talent of creating rangoli with a robot
