@@ -17,7 +17,7 @@ Need statement:A boy in an upcoming Rangoli competition wants to show his talent
 ***
 |Sl.No|Questions to be asked|this question helps the designer to|answers|
 |-----|---------------------|-----------------------------------|-------|
-|1.|Within how much time must it complete the rangoli|identify objective|10 minutes max|
+|1.|Within how much time must it complete the rangoli|identify objective|5 minutes max|
 |2.|How many designs must the machine print|identify objective|atleast 3 designs|
 |3.|How many colours should the machine be able to print|identify objective|atleast 3 colors|
 |4.|What is the size of the rangoli you want the machine to print|identify objective|20X20 cms|
