@@ -98,7 +98,7 @@ This robot uses the MATLAB software to print the image.The image to be printed i
 
 reference:https://www.youtube.com/watch?v=urSn8x7NfRU
 
-## **X-Y plotter mechanism**
+## **CNC mechanism**
 ***
 ![Fig[10]: X-Y plotter mechanism](https://www.stemfinity.com/image/cache/catalog/Makeblock/Makeblock-XY-PlotterRobotKitv2.0-withElectronics-2-500x554.jpg)
 
