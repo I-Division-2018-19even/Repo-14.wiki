@@ -49,3 +49,4 @@ A boy in an upcoming Rangoli competition wants to show his talent of creating a 
 |----------------|----------------|
 | |indicate if rangoli is empty|  
 |Load the Rangoli|| |
+| |Store the Rangoli|
