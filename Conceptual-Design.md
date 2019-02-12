@@ -51,9 +51,8 @@ A boy in an upcoming Rangoli competition wants to show his talent of creating a 
 |Load the Rangoli|| |
 | |Store the Rangoli|
 
-|----------------|----------------|
-## Input unit
 
+## Input unit
 |User Interaction|System Behaviour|
 
 
