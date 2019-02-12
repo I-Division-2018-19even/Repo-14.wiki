@@ -39,12 +39,14 @@ A boy in an upcoming Rangoli competition wants to show his talent of creating a 
 |3|pen tip design|round tip|broad tip|cross tip|oval topped tip|
 |4|storage unit|cylindrical|cuboidal|Büchner funnel|Tray-shaped|
 |5|pen movement|X-Y plane|step wise|uniform| |
-|6|image input|inkspace|autodesk fusion 360| | |
+|6|image input|inkscape|autodesk fusion 360| | |
 |7|image processing|arduino|cnc shield| | |
 |8|indication|loud buzz|series of buzz|single buzz|alternate buzz|
 |9|micro controller|arduino|raspberri|ARM processor|NXP|
 |10|pen shape|cylidrical|conical|broad tipped cylidrical|short tipped cylindrical| 
 
+
+## 1.Storing unit
 |User Interaction|System Behaviour|
 |----------------|----------------|
 | |indicate if rangoli is empty|  
@@ -52,11 +54,20 @@ A boy in an upcoming Rangoli competition wants to show his talent of creating a 
 | |Store the Rangoli|
 
 
-## Input unit
+## 2. Input unit
 |User Interaction|System Behaviour|
 |----------------|----------------|
 |Input design through Inkscape|  |
 |Generate G-code| |
 |Send G-code to Arduino through GRBL controller software|Accept the input from the user|
+
+## 3.Operating unit
+|User Interaction|System Behaviour|
+|----------------|----------------|
+| |Send the received input to  Arduino|
+| |Send the input tho CNC shield|
+| |Send the stepper signals to Motor|
+| |Move according to the input to generate the required pattern|
+| |Indicate the process of completion of the user|
 
 
