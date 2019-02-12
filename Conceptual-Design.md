@@ -57,5 +57,6 @@ A boy in an upcoming Rangoli competition wants to show his talent of creating a 
 |----------------|----------------|
 |Input design through Inkscape|  |
 |Generate G-code| |
+|Send G-code to Arduino through GRBL controller software|Accept the input from the user|
 
 
