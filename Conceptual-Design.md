@@ -16,10 +16,15 @@ A boy in an upcoming Rangoli competition wants to show his talent of creating a 
 ***
 
 1.Storage
+
 2.Portable
+
 3.Colour selection
+
 4.Different designs
+
 5.Ability to indicate the process completion or initialisation
+
 6.Efficiency(no spillage of rangoli)
  
 
