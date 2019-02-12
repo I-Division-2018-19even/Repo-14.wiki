@@ -70,4 +70,8 @@ A boy in an upcoming Rangoli competition wants to show his talent of creating a 
 | |Move according to the input to generate the required pattern|
 | |Indicate the process of completion of the user|
 
+### **Functional Tree **
+***
+https://user-images.githubusercontent.com/46931979/52656713-edfecf80-2f1c-11e9-80e0-904c63543fe2.png
+
 
