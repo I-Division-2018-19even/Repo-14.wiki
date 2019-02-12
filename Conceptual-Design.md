@@ -26,6 +26,13 @@ A boy in an upcoming Rangoli competition wants to show his talent of creating a 
 5.Ability to indicate the process completion or initialisation
 
 6.Efficiency(no spillage of rangoli)
+
+
+# **Morphological Chart**
+***
+
+|Sl.no|Function|mean 1|mean 2|mean 3|mean 4|
+|-----|--------|------|------|------|------|
  
 
 
