@@ -8,7 +8,8 @@ A boy in an upcoming Rangoli competition wants to show his talent of creating a 
 # **Black Box**
 ***
 
-![blackbox](https://user-images.githubusercontent.com/46932559/52644158-4ecdde00-2f04-11e9-8b6d-7c865e2daf59.jpeg)
+![](https://user-images.githubusercontent.com/46931979/52658527-4506a380-2f21-11e9-81b0-6afb34dcc6f8.png)
+
 
 # **Glass Box**
 ***
