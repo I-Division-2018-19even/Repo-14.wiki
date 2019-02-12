@@ -33,7 +33,7 @@ A boy in an upcoming Rangoli competition wants to show his talent of creating a 
 
 |Sl.no|Function|mean 1|mean 2|mean 3|mean 4|
 |-----|--------|------|------|------|------|
- 
+|framework|X-Y plotter(using linear bearings)|X-Y plotter (using pulleys)|movable X-Y plane|movable X_Y plotter using motors)| 
 
 
 
