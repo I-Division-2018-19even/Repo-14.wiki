@@ -33,8 +33,15 @@ A boy in an upcoming Rangoli competition wants to show his talent of creating a 
 
 |Sl.no|Function|mean 1|mean 2|mean 3|mean 4|
 |-----|--------|------|------|------|------|
-|framework|X-Y plotter(using linear bearings)|X-Y plotter (using pulleys)|movable X-Y plane|movable X_Y plotter using motors)| 
-
+|1|framework|X-Y plotter(using linear bearings)|X-Y plotter (using pulleys)|movable X-Y plane|movable X_Y plotter (using motors)|
+|2|power supply|Ac supply|Dc supply|conventional source(sunlight)|power supply through adapter|
+|3|pen tip design|round tip|broad tip|cross tip|oval topped tip|
+|4|storage unit|cylindrical|cuboidal|Büchner funnel|Tray-shaped|
+|5|pen movement|x_y plane|step wise|uniform| |
+|6|image input|inkspace|autodesk fusion 360| | |
+|7|image processing|arduino|cnc shield| | |
+|8|indication|loud buzz|series of buzz|single buzz|alternate buzz|
+  
 
 
 
