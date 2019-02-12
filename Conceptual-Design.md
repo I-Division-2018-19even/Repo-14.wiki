@@ -38,10 +38,11 @@ A boy in an upcoming Rangoli competition wants to show his talent of creating a 
 |2|power supply|Ac supply|Dc supply|conventional source(sunlight)|power supply through adapter|
 |3|pen tip design|round tip|broad tip|cross tip|oval topped tip|
 |4|storage unit|cylindrical|cuboidal|Büchner funnel|Tray-shaped|
-|5|pen movement|x_y plane|step wise|uniform| |
+|5|pen movement|X-Y plane|step wise|uniform| |
 |6|image input|inkspace|autodesk fusion 360| | |
 |7|image processing|arduino|cnc shield| | |
 |8|indication|loud buzz|series of buzz|single buzz|alternate buzz|
-  
+|9|micro controller|arduino|raspberri|ARM processor|NXP|
+|10|pen shape|cylidrical|conical|broad tipped cylidrical|short tipped cylindrical| 
 
 
