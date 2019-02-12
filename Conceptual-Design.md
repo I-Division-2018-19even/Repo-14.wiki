@@ -54,6 +54,7 @@ A boy in an upcoming Rangoli competition wants to show his talent of creating a 
 
 ## Input unit
 |User Interaction|System Behaviour|
-|Input design through Inkscape| | |
+|----------------|----------------|
+|Input design through Inkscape|  |
 
 
