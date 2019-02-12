@@ -45,4 +45,6 @@ A boy in an upcoming Rangoli competition wants to show his talent of creating a 
 |9|micro controller|arduino|raspberri|ARM processor|NXP|
 |10|pen shape|cylidrical|conical|broad tipped cylidrical|short tipped cylindrical| 
 
-
+|User Interaction|System Behaviour|
+|----------------|----------------|
+| |indicate if rangoli is empty|  
