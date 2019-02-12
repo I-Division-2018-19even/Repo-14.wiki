@@ -56,5 +56,6 @@ A boy in an upcoming Rangoli competition wants to show his talent of creating a 
 |User Interaction|System Behaviour|
 |----------------|----------------|
 |Input design through Inkscape|  |
+|Generate G-code| |
 
 
