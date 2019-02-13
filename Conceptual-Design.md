@@ -19,7 +19,7 @@ A boy in an upcoming Rangoli competition wants to show his talent of creating a 
 
 2.Portable.
 
-3.Colour selection.
+3.Different colour 
 
 4.Different designs.
 
@@ -54,6 +54,15 @@ A boy in an upcoming Rangoli competition wants to show his talent of creating a 
 | |Send the stepper signals to Motor|
 | |Move according to the input to generate the required pattern|
 | |Indicate the process of completion of the user|
+
+
+## Drawing Unit
+
+|User Interaction|system behavior|
+|----------------|---------------|
+| |take input from CNC shield|
+| |take rangoli from the storage unit|
+| |move according to the G-code co-ordinates|
 
 
 ### **Functional Tree **
