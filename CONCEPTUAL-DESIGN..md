@@ -81,16 +81,16 @@ A boy in an upcoming Rangoli competition wants to show his talent of creating a 
 
 |Sl.no|Function|mean 1|mean 2|mean 3|mean 4|
 |-----|--------|------|------|------|------|
-|1|framework|X-Y plotter(using linear bearings)|X-Y plotter (using pulleys)|movable X-Y plane|movable X_Y plotter (using motors)|
-|2|power supply|Ac supply|Dc supply|conventional source(sunlight)|power supply through adapter|
-|3|pen tip design|round tip|broad tip|cross tip|oval topped tip|
-|4|storage unit|cylindrical|cuboidal|Büchner funnel|Tray-shaped|
-|5|pen movement|X-Y plane|step wise|uniform| |
-|6|image input|inkscape|autodesk fusion 360| | |
-|7|image processing|arduino|cnc shield| | |
-|8|indication|loud buzz|series of buzz|single buzz|alternate buzz|
-|9|micro controller|arduino|raspberri|ARM processor|NXP|
-|10|pen shape|cylidrical|conical|broad tipped cylidrical|short tipped cylindrical| 
+|1|Framework|X-Y plotter(using linear bearings)|X-Y plotter (using pulleys)|Movable X-Y plane|Movable X_Y plotter (using motors)|
+|2|Power supply|Ac supply|Dc supply|Conventional source(sunlight)|Power supply through adapter|
+|3|Pen tip design|Round tip|Broad tip|Cross tip|Oval topped tip|
+|4|Storage unit|Cylindrical|Cuboidal|Büchner funnel|Tray-shaped|
+|5|Pen movement|X-Y plane|Step wise|uniform| |
+|6|Image input|Inkscape|Autodesk fusion 360| | |
+|7|Image processing|Arduino|CNC shield| | |
+|8|Indication|Loud buzz|Series of buzz|single buzz|Alternate buzz|
+|9|Micro controller|Arduino|Raspberry|ARM processor|NXP|
+|10|Pen shape|Cylidrical|Conical|Broad tipped cylidrical|Short tipped cylindrical| 
 
 # Designs
 ***
