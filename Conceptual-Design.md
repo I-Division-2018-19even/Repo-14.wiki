@@ -27,8 +27,12 @@ A boy in an upcoming Rangoli competition wants to show his talent of creating a 
 
 6.Efficiency(no spillage of rangoli)
 
+#** User interaction system behavior**
+***
+
+
 ## 1.Storing unit
-|User Interaction|System Behaviour|
+|User Interaction|System Behavior|
 |----------------|----------------|
 | |indicate if rangoli is empty|  
 |Load the Rangoli|| |
