@@ -19,7 +19,7 @@ A boy in an upcoming Rangoli competition wants to show his talent of creating a 
 
 2.Portable.
 
-3.Different colour 
+3.Different colourS. 
 
 4.Different designs.
 
