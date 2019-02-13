@@ -34,7 +34,7 @@ A boy in an upcoming Rangoli competition wants to show his talent of creating a 
 ## 1.Storing unit
 |User Interaction|System Behavior|
 |----------------|----------------|
-| |indicate if rangoli is empty|  
+| |Indicate if rangoli is empty|  
 |Load the Rangoli|| |
 | |Store the Rangoli|
 
@@ -60,16 +60,16 @@ A boy in an upcoming Rangoli competition wants to show his talent of creating a 
 
 |User Interaction|system behavior|
 |----------------|---------------|
-| |take input from CNC shield|
-| |take rangoli from the storage unit|
-| |move according to the G-code co-ordinates|
+| |Take input from CNC shield|
+| |Take rangoli from the storage unit|
+| |Move according to the G-code co-ordinates|
 
 
 ### **FUNCTOINAL  TREE**
 ***
 ![](https://user-images.githubusercontent.com/46931979/52656713-edfecf80-2f1c-11e9-80e0-904c63543fe2.png)
 
-# **Glass Box**
+# **GLASS BOX**
 ***
 
 ![](https://user-images.githubusercontent.com/46931979/52658363-d6294a80-2f20-11e9-9065-42f68e10f5cc.png)
