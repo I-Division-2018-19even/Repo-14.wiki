@@ -1,4 +1,4 @@
-# **Need Statement** 
+# **NEED STATEMENT** 
 ***
 
 
@@ -12,22 +12,22 @@ A boy in an upcoming Rangoli competition wants to show his talent of creating a 
 
 
 
-# **Main Functions**
+# **MAIN FUNCTIONS**
 ***
 
-1.Storage
+1.Storage.
 
-2.Portable
+2.Portable.
 
-3.Colour selection
+3.Colour selection.
 
-4.Different designs
+4.Different designs.
 
-5.Ability to indicate the process completion or initialisation
+5.Ability to indicate the process completion or initialisation.
 
-6.Efficiency(no spillage of rangoli)
+6.Efficiency(no spillage of rangoli).
 
-#  User interaction system behavior
+#  USER INTERACTION SYSTEM BEHAVIOR.
 ***
 
 
