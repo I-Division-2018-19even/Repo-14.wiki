@@ -76,7 +76,7 @@ A boy in an upcoming Rangoli competition wants to show his talent of creating a 
 
 
 
-# **Morphological Chart**
+# **MORPHOLOGICAL CHART**
 ***
 
 |Sl.no|Function|mean 1|mean 2|mean 3|mean 4|
