@@ -95,7 +95,15 @@ A boy in an upcoming Rangoli competition wants to show his talent of creating a 
 # Designs
 ***
 
+## Design 1
+
 ![](https://user-images.githubusercontent.com/46929181/52684233-9045a400-2f6b-11e9-9b69-b33bc519f315.jpeg)
+
+## Design 2
+
+https://github.com/I-Division-2018-19even/Repo-14/issues/2#issuecomment-463040393
+
+
 
 
 
