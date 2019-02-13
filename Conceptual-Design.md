@@ -11,10 +11,6 @@ A boy in an upcoming Rangoli competition wants to show his talent of creating a 
 ![](https://user-images.githubusercontent.com/46931979/52658527-4506a380-2f21-11e9-81b0-6afb34dcc6f8.png)
 
 
-# **Glass Box**
-***
-
-![](https://user-images.githubusercontent.com/46931979/52658363-d6294a80-2f20-11e9-9065-42f68e10f5cc.png)
 
 # **Main Functions**
 ***
@@ -30,24 +26,6 @@ A boy in an upcoming Rangoli competition wants to show his talent of creating a 
 5.Ability to indicate the process completion or initialisation
 
 6.Efficiency(no spillage of rangoli)
-
-
-# **Morphological Chart**
-***
-
-|Sl.no|Function|mean 1|mean 2|mean 3|mean 4|
-|-----|--------|------|------|------|------|
-|1|framework|X-Y plotter(using linear bearings)|X-Y plotter (using pulleys)|movable X-Y plane|movable X_Y plotter (using motors)|
-|2|power supply|Ac supply|Dc supply|conventional source(sunlight)|power supply through adapter|
-|3|pen tip design|round tip|broad tip|cross tip|oval topped tip|
-|4|storage unit|cylindrical|cuboidal|Büchner funnel|Tray-shaped|
-|5|pen movement|X-Y plane|step wise|uniform| |
-|6|image input|inkscape|autodesk fusion 360| | |
-|7|image processing|arduino|cnc shield| | |
-|8|indication|loud buzz|series of buzz|single buzz|alternate buzz|
-|9|micro controller|arduino|raspberri|ARM processor|NXP|
-|10|pen shape|cylidrical|conical|broad tipped cylidrical|short tipped cylindrical| 
-
 
 ## 1.Storing unit
 |User Interaction|System Behaviour|
@@ -73,7 +51,34 @@ A boy in an upcoming Rangoli competition wants to show his talent of creating a 
 | |Move according to the input to generate the required pattern|
 | |Indicate the process of completion of the user|
 
+
 ### **Functional Tree **
 ***
 ![](https://user-images.githubusercontent.com/46931979/52656713-edfecf80-2f1c-11e9-80e0-904c63543fe2.png)
+
+# **Glass Box**
+***
+
+![](https://user-images.githubusercontent.com/46931979/52658363-d6294a80-2f20-11e9-9065-42f68e10f5cc.png)
+
+
+
+# **Morphological Chart**
+***
+
+|Sl.no|Function|mean 1|mean 2|mean 3|mean 4|
+|-----|--------|------|------|------|------|
+|1|framework|X-Y plotter(using linear bearings)|X-Y plotter (using pulleys)|movable X-Y plane|movable X_Y plotter (using motors)|
+|2|power supply|Ac supply|Dc supply|conventional source(sunlight)|power supply through adapter|
+|3|pen tip design|round tip|broad tip|cross tip|oval topped tip|
+|4|storage unit|cylindrical|cuboidal|Büchner funnel|Tray-shaped|
+|5|pen movement|X-Y plane|step wise|uniform| |
+|6|image input|inkscape|autodesk fusion 360| | |
+|7|image processing|arduino|cnc shield| | |
+|8|indication|loud buzz|series of buzz|single buzz|alternate buzz|
+|9|micro controller|arduino|raspberri|ARM processor|NXP|
+|10|pen shape|cylidrical|conical|broad tipped cylidrical|short tipped cylindrical| 
+
+
+
 
