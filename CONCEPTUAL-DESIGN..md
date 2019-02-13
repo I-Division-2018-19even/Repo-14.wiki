@@ -65,7 +65,7 @@ A boy in an upcoming Rangoli competition wants to show his talent of creating a 
 | |move according to the G-code co-ordinates|
 
 
-### **Functional Tree **
+### **FUNCTOINAL  TREE**
 ***
 ![](https://user-images.githubusercontent.com/46931979/52656713-edfecf80-2f1c-11e9-80e0-904c63543fe2.png)
 
