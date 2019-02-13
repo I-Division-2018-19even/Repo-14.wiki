@@ -103,6 +103,10 @@ A boy in an upcoming Rangoli competition wants to show his talent of creating a 
 
 ![](https://user-images.githubusercontent.com/46929181/52684731-3645de00-2f6d-11e9-99ad-2ea933e62b23.jpeg)
 
+## Design 3
+
+![](https://user-images.githubusercontent.com/46929181/52684835-9c326580-2f6d-11e9-99fb-b6fba0440620.jpeg)
+
 
 
 
