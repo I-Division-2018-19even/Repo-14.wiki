@@ -101,7 +101,7 @@ A boy in an upcoming Rangoli competition wants to show his talent of creating a 
 
 ## Design 2
 
-https://github.com/I-Division-2018-19even/Repo-14/issues/2#issuecomment-463040393
+![](https://github.com/I-Division-2018-19even/Repo-14/issues/2#issuecomment-463040393)
 
 
 
