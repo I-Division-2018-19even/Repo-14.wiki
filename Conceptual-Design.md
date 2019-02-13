@@ -27,7 +27,7 @@ A boy in an upcoming Rangoli competition wants to show his talent of creating a 
 
 6.Efficiency(no spillage of rangoli)
 
-#** User interaction system behavior**
+# ** User interaction system behavior**
 ***
 
 
