@@ -13,4 +13,8 @@
 |Objectives|Weightage|Design Idea 1|Design Idea 2|Design Idea 3|Design Idea 4|
 |----------|---------|-------------|-------------|-------------|-------------|
 |Different designs|7|Datum|+|+|0|
+|Attractive|4|Datum|++|+|-|
+|Portable|6|Datum|+|-|+|
+|Automatic|5|Datum|0|0|0|
+|+ score| | |21|11|6|
  
