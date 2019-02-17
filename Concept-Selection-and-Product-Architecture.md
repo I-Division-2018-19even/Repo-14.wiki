@@ -2,6 +2,7 @@
 
 
 |Objectives|Weightage|
+|----------|---------|
 |Different designs|7|
 |Attractive|4|
 |Portable|6|
