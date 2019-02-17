@@ -45,3 +45,5 @@ The Best Concept selected is Design 2.
 ||Portable|0|As it has pulley mechanism it is less portable but design 1 also has the pulley mechanisms so it's score is equal to that of design 1.|
 ||Automatic|0|As all the machines are controlled by machine they are fully automatic but in this machine it has pulley mechanisms so there are chances of belt slippage as that of design.|
  
+
+# Selected design
