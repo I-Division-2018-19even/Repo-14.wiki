@@ -29,4 +29,7 @@ The Best Concept selected is Design 2.
 |Design Idea No.|Objective|Score given|Justification|
 |---------------|---------|-----------|-------------|
 |1|Different designs| | |
+||Attractive| | |
+||Portable| | |
+||Automatic| | |
  
