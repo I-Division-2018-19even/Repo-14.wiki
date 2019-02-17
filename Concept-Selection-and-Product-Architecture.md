@@ -36,12 +36,12 @@ The Best Concept selected is Design 2.
 ||Attractive|14|The machine is supported by the frame and sliding mechanisms it will look attractive compared to the design.|
 ||Portable|6|The machine is more portable than Design 1 because it does not have any pulleys.|
 ||Automatic|0|As all the machines are controlled by machine they are fully automatic.|
-|3|Different designs|7|As the machine must be able to produce all patterns given by the user it is able to produce  different design|
-||Attractive| | |
-||Portable| | | 
-||Automatic| | |
-|4|Different designs| | |
-||Attractive| | |
-||Portable| | |
-||Automatic| | |
+|3|Different designs|7|As the machine must be able to produce all patterns given by the user it is able to produce  different design.|
+||Attractive|4|This machine looks attractive than design because it has sliding mechanism but it does not have any frame so the Design 2 looks more attractive than this design.|
+||Portable|-6|This machine is less portable compared to other designs as the rods on which the motor slides are delicate and difficult to carry.| 
+||Automatic|0|As all the machines are controlled by machine they are fully automatic.|
+|4|Different designs|7|As the machine must be able to produce all the patterns given by the user it is able to produce different design.|
+||Attractive|-4|This machine has a lot of pulley mechanisms so it will not look attractive than the other machine.|
+||Portable|0|As it has pulley mechanism it is less portable but design 1 also has the pulley mechanisms so it's score is equal to that of design 1.|
+||Automatic|0|As all the machines are controlled by machine they are fully automatic but in this machine it has pulley mechanisms so there are chances of belt slippage as that of design.|
  
