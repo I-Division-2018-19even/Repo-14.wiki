@@ -32,8 +32,8 @@ The Best Concept selected is Design 2.
 ||Attractive|-|Datum|
 ||Portable|-|Datum|
 ||Automatic|-|Datum|
-|2|Different designs|7|As the machine must be able to process all the patterns given by the user it is able to produce different design |
-||Attractive| | |
+|2|Different designs|7|As the machine must be able to process all the patterns given by the user it is able to produce different design. |
+||Attractive|14|The machine is supported by the frame and sliding mechanisms it will look attractive compared to the design |
 ||Portable| | |
 ||Automatic| | |
 |3|Different designs| | |
