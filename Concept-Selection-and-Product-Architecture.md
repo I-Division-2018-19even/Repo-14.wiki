@@ -12,4 +12,5 @@
 
 |Objectives|Weightage|Design Idea 1|Design Idea 2|Design Idea 3|Design Idea 4|
 |----------|---------|-------------|-------------|-------------|-------------|
+|Different designs|7|Datum|+|+|0|
  
