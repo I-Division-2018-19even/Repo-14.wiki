@@ -28,11 +28,11 @@ The Best Concept selected is Design 2.
 
 |Design Idea No.|Objective|Score given|Justification|
 |---------------|---------|-----------|-------------|
-|1|Different designs| | |
-||Attractive| | |
-||Portable| | |
-||Automatic| | |
-|2|Different designs| | |
+|1|Different designs|-|Datum|
+||Attractive|-|Datum|
+||Portable|-|Datum|
+||Automatic|-|Datum|
+|2|Different designs|7|As the machine must be able to process all the patterns given by the user it is able to produce different design |
 ||Attractive| | |
 ||Portable| | |
 ||Automatic| | |
