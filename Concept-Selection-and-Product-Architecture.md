@@ -20,6 +20,9 @@
 |- Score| | |0|-6|-4|
 |Total| | |21|5|2|
 
+The Best Concept selected is Design 2.
+
+
 
 # Justification of Pugh chart
  
