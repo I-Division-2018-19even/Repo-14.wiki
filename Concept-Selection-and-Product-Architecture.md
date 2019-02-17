@@ -16,5 +16,7 @@
 |Attractive|4|Datum|++|+|-|
 |Portable|6|Datum|+|-|+|
 |Automatic|5|Datum|0|0|0|
-|+ score| | |21|11|6|
+|+ Score| | |21|11|6|
+|- Score| | |0|-6|-4|
+|Total| | |21|5|2|
  
