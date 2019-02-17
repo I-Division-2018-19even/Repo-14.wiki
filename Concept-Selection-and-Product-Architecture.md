@@ -25,4 +25,8 @@ The Best Concept selected is Design 2.
 
 
 # Justification of Pugh chart
+
+|Design Idea No.|Objective|Score given|Justification|
+|---------------|---------|-----------|-------------|
+|1|Different designs| | |
  
