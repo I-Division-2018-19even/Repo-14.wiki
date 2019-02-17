@@ -47,3 +47,4 @@ The Best Concept selected is Design 2.
  
 
 # Selected design
+/Users/nagapuneeth/Desktop/Screenshot 2019-02-17 at 11.02.48 PM.png
