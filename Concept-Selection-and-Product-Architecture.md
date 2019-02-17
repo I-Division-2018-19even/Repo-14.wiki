@@ -12,13 +12,13 @@
 
 |Objectives|Weightage|Design Idea 1|Design Idea 2|Design Idea 3|Design Idea 4|
 |----------|---------|-------------|-------------|-------------|-------------|
-|Different designs|7|Datum|+|+|0|
+|Different designs|7|Datum|+|+|+|
 |Attractive|4|Datum|++|+|-|
-|Portable|6|Datum|+|-|+|
+|Portable|6|Datum|+|-|0|
 |Automatic|5|Datum|0|0|0|
-|+ Score| | |21|11|6|
+|+ Score| | |21|11|7|
 |- Score| | |0|-6|-4|
-|Total| | |21|5|2|
+|Total| | |21|5|3|
 
 The Best Concept selected is Design 2.
 
@@ -29,6 +29,18 @@ The Best Concept selected is Design 2.
 |Design Idea No.|Objective|Score given|Justification|
 |---------------|---------|-----------|-------------|
 |1|Different designs| | |
+||Attractive| | |
+||Portable| | |
+||Automatic| | |
+|2|Different designs| | |
+||Attractive| | |
+||Portable| | |
+||Automatic| | |
+|3|Different designs| | |
+||Attractive| | |
+||Portable| | | 
+||Automatic| | |
+|4|Different designs| | |
 ||Attractive| | |
 ||Portable| | |
 ||Automatic| | |
