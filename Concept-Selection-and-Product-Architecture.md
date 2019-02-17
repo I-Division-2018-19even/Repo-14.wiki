@@ -33,10 +33,10 @@ The Best Concept selected is Design 2.
 ||Portable|-|Datum|
 ||Automatic|-|Datum|
 |2|Different designs|7|As the machine must be able to process all the patterns given by the user it is able to produce different design. |
-||Attractive|14|The machine is supported by the frame and sliding mechanisms it will look attractive compared to the design |
-||Portable| | |
-||Automatic| | |
-|3|Different designs| | |
+||Attractive|14|The machine is supported by the frame and sliding mechanisms it will look attractive compared to the design.|
+||Portable|6|The machine is more portable than Design 1 because it does not have any pulleys.|
+||Automatic|0|As all the machines are controlled by machine they are fully automatic.|
+|3|Different designs|7|As the machine must be able to produce all patterns given by the user it is able to produce  different design|
 ||Attractive| | |
 ||Portable| | | 
 ||Automatic| | |
