@@ -19,4 +19,7 @@
 |+ Score| | |21|11|6|
 |- Score| | |0|-6|-4|
 |Total| | |21|5|2|
+
+
+# Justification of Pugh chart
  
