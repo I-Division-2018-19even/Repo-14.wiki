@@ -65,3 +65,9 @@ The Best Concept selected is Design 2.
 | |Sub System 2|Sub System 3|Sub system 4|
 |-|------------|------------|------------|
 |Energy Interaction| | | |
+|Data Interaction| | | |
+|Material Interaction| | | |
+|Spatial Interaction| | | |
+
+# Explanation:
+
