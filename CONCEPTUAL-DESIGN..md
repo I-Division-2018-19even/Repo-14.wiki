@@ -72,8 +72,7 @@ A boy in an upcoming Rangoli competition wants to show his talent of creating a 
 # **GLASS BOX**
 ***
 
-![](https://user-images.githubusercontent.com/46931979/52658363-d6294a80-2f20-11e9-9065-42f68e10f5cc.png)
-
+![](https://user-images.githubusercontent.com/46932559/52942930-fc703f80-3391-11e9-8329-e1b071317e66.png)
 
 
 # **MORPHOLOGICAL CHART**
