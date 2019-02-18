@@ -60,9 +60,9 @@ The Best Concept selected is Design 2.
 |4| |
 
 
-## System Interaction details table
+# System Interaction details table
 
-# Sub System 1
+## Sub System 1
 
 
 | |Sub System 2|Sub System 3|Sub system 4|
@@ -72,9 +72,9 @@ The Best Concept selected is Design 2.
 |Material Interaction| | | |
 |Spatial Interaction| | | |
 
-# Explanation:
+## Explanation:
 
-# Sub System 2
+## Sub System 2
 
 | |Sub System 1|Sub System 3|Sub System 4|
 |-|------------|------------|------------|
@@ -83,4 +83,24 @@ The Best Concept selected is Design 2.
 |Material Interaction| | | |
 |Spatial Interaction| | | |
 
-# Expalanation:
+## Explanation:
+
+## Sub System 3
+| |Sub System 1|Sub System 2|Sub System 4|
+|-|------------|------------|------------|
+|Energy Interaction| | | |
+|Data Interaction| | | |
+|Material Interaction| | | |
+|Spatial Interaction| | | |
+
+## Explanation:
+
+## Sub System 4
+| |Sub System 1|Sub System 2|Sub System 3|
+|-|------------|------------|------------|
+|Energy Interaction| | | |
+|Data Interaction| | | |
+|Material Interaction| | | |
+|Spatial Interaction| | | |
+
+## Explanation:
