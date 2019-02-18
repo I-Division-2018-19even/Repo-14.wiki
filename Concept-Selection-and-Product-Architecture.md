@@ -109,7 +109,7 @@ Data processing unit has the material interaction with storage unit as the proce
 | |Sub System 1|Sub System 2|Sub System 3|
 |-|------------|------------|------------|
 |Energy Interaction| 0 | 0 | 0 |
-|Data Interaction| 1 | 1 | 1 |
+|Data Interaction| 0 | 1 | 1 |
 |Material Interaction| 1 | 0 | 0 |
 |Spatial Interaction| 0 | 0 | 0 |
 
