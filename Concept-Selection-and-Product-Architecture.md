@@ -52,6 +52,8 @@ The Best Concept selected is Design 2.
 
 # Glass box with identified subsystems 
 
+![](https://github.com/I-Division-2018-19even/Repo-14/issues/2#issuecomment-463040393)
+
 
 # Identified Sub Systems list:
 
