@@ -1,4 +1,4 @@
-# Weights assigned to prioritised objectives
+# WEIGHTS ASSIGNED TO PRIORITISED OBJECTIVES
 
 
 |Objectives|Weightage|
