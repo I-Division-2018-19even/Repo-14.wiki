@@ -50,7 +50,7 @@ The Best Concept selected is Design 2.
 ![](https://github.com/I-Division-2018-19even/Repo-14/blob/master/Screenshot%202019-02-17%20at%2011.02.48%20PM.png?raw=true)
 
 
-# Glass box with identified subsyste
+# Glass box with identified subsystems
 
 ![](https://user-images.githubusercontent.com/46929181/52933510-9c6d9f00-3379-11e9-8aed-ea25395fc1df.png)
 
