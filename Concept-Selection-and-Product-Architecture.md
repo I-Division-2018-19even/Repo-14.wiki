@@ -64,7 +64,7 @@ The Best Concept selected is Design 2.
 |1| Storage unit  |
 |2| Input unit |
 |3| Data processing unit|
-|4| Drwaing unit |
+|4| Drawing unit |
 
 
 # System Interaction details table
