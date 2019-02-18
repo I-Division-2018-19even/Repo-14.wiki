@@ -59,12 +59,12 @@ The Best Concept selected is Design 2.
 
 # Identified Sub Systems list:
 
-|Sl.No|Sub Systemname|
+|Sl.No|Sub System name|
 |-----|--------------|
-|1| |
-|2| |
-|3| |
-|4| |
+|1| Storage unit  |
+|2| Input unit |
+|3| Data processing unit|
+|4| Drwaing unit |
 
 
 # System Interaction details table
@@ -79,7 +79,7 @@ The Best Concept selected is Design 2.
 |Material Interaction| | | |
 |Spatial Interaction| | | |
 
-### Explanation:
+## Explanation:
 
 ## Sub System 2
 
@@ -90,7 +90,7 @@ The Best Concept selected is Design 2.
 |Material Interaction| | | |
 |Spatial Interaction| | | |
 
-### Explanation:
+## Explanation:
 
 ## Sub System 3
 | |Sub System 1|Sub System 2|Sub System 4|
@@ -100,7 +100,7 @@ The Best Concept selected is Design 2.
 |Material Interaction| | | |
 |Spatial Interaction| | | |
 
-### Explanation:
+## Explanation:
 
 ## Sub System 4
 | |Sub System 1|Sub System 2|Sub System 3|
@@ -110,4 +110,4 @@ The Best Concept selected is Design 2.
 |Material Interaction| | | |
 |Spatial Interaction| | | |
 
-### Explanation:
+## Explanation:
