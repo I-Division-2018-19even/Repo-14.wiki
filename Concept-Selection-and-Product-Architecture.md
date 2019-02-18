@@ -80,6 +80,7 @@ The Best Concept selected is Design 2.
 |Spatial Interaction| 0 | 1 | 1 |
 
 ## Explanation:
+The Storage unit stores the materials the user has given and indicates the user if it is empty.It also helps in the supplying of right amount of material to the drawing unit as per the instruction of data processing unit
 
 ## Sub System 2
 
