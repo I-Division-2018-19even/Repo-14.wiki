@@ -74,10 +74,10 @@ The Best Concept selected is Design 2.
 
 | |Sub System 2|Sub System 3|Sub system 4|
 |-|------------|------------|------------|
-|Energy Interaction| | | |
-|Data Interaction| | | |
-|Material Interaction| | | |
-|Spatial Interaction| | | |
+|Energy Interaction| 0 | 0 | 0 |
+|Data Interaction| 1 | 0| 1 |
+|Material Interaction| 0 | 0 | 1 |
+|Spatial Interaction| 0 | 1 | 1 |
 
 ## Explanation:
 
@@ -85,29 +85,29 @@ The Best Concept selected is Design 2.
 
 | |Sub System 1|Sub System 3|Sub System 4|
 |-|------------|------------|------------|
-|Energy Interaction| | | |
-|Data Interaction| | | |
-|Material Interaction| | | |
-|Spatial Interaction| | | |
+|Energy Interaction| 0 | 0 | 0 |
+|Data Interaction| 1| 1 | |
+|Material Interaction| 0 | 0 | |
+|Spatial Interaction| 0 | 0 | 0 |
 
 ## Explanation:
 
 ## Sub System 3
 | |Sub System 1|Sub System 2|Sub System 4|
 |-|------------|------------|------------|
-|Energy Interaction| | | |
+|Energy Interaction| 0 | 0 | 0 |
 |Data Interaction| | | |
 |Material Interaction| | | |
-|Spatial Interaction| | | |
+|Spatial Interaction| 0 | 0 | 0 |
 
 ## Explanation:
 
 ## Sub System 4
 | |Sub System 1|Sub System 2|Sub System 3|
 |-|------------|------------|------------|
-|Energy Interaction| | | |
+|Energy Interaction| 0 | 0 | 0 |
 |Data Interaction| | | |
 |Material Interaction| | | |
-|Spatial Interaction| | | |
+|Spatial Interaction| 0 | 0 | 0 |
 
 ## Explanation:
