@@ -104,6 +104,8 @@ The Input unit reads the data from the user and sends the recieved data to proce
 
 ## Explanation:
 
+Data processing unit has the material interaction with storage unit as the processed data will instruct the drawing unit how to move to produce the input patterns.
+
 ## Sub System 4
 | |Sub System 1|Sub System 2|Sub System 3|
 |-|------------|------------|------------|
@@ -113,3 +115,5 @@ The Input unit reads the data from the user and sends the recieved data to proce
 |Spatial Interaction| 0 | 0 | 0 |
 
 ## Explanation:
+
+Drawing unit has the data interaction with all the units as the drawing unit has to take input from all the systems
