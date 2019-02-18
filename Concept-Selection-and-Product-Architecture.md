@@ -116,3 +116,5 @@ Data processing unit has the material interaction with storage unit as the proce
 ## Explanation:
 
 Drawing unit has the data interaction with all the units as the drawing unit has to take input from all the systems.
+
+## **Functional tree v/s component hierarchy**
