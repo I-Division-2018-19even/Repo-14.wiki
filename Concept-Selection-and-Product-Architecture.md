@@ -59,8 +59,8 @@ The Best Concept selected is Design 2.
 |3| |
 |4| |
 
-
-|Sub System 1|
+# Sub System 1
 |------------|
 | |Sub System 2|Sub System 3|Sub system 4|
+|-|------------|------------|------------|
 |Energy Interaction| | | |
