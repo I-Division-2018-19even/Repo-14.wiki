@@ -8,7 +8,7 @@
 |Portable|6|
 |Automatic|5|
 
-# Pugh Chart
+# PUGH CHART
 
 |Objectives|Weightage|Design Idea 1|Design Idea 2|Design Idea 3|Design Idea 4|
 |----------|---------|-------------|-------------|-------------|-------------|
@@ -24,7 +24,7 @@ The Best Concept selected is Design 2.
 
 
 
-# Justification of Pugh chart
+# JUSTIFICATION OF PUGH CHART
 
 |Design Idea No.|Objective|Score given|Justification|
 |---------------|---------|-----------|-------------|
