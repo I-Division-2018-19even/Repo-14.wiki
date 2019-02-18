@@ -48,7 +48,7 @@ The Best Concept selected is Design 2.
 
 # Selected design
 
-![](https://user-images.githubusercontent.com/46932559/52942136-6556b800-3390-11e9-9c22-20001c211abc.png)
+![](https://user-images.githubusercontent.com/46931979/52916840-51687300-330a-11e9-924f-51292c963548.png)
 
 
 # Glass box with identified subsystems
