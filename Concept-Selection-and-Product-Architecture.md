@@ -80,7 +80,7 @@ The Best Concept selected is Design 2.
 |Spatial Interaction| 0 | 1 | 1 |
 
 ## Explanation:
-The Storage unit stores the materials the user has given and indicates the user if it is empty.It also helps in the supplying of right amount of material to the drawing unit as per the instruction of data processing unit
+The Storage unit stores the materials the user has given and indicates the user if it is empty.It also helps in the supplying of right amount of material to the drawing unit as per the instruction of data processing unit.As it is the main unit it has the spatial interaction with processing unit and the drawing unit.
 
 ## Sub System 2
 
@@ -92,6 +92,7 @@ The Storage unit stores the materials the user has given and indicates the user 
 |Spatial Interaction| 0 | 0 | 0 |
 
 ## Explanation:
+The Input unit reads the data from the user and sends the recieved data to processing unit and it also sends the data to the drawing unit.
 
 ## Sub System 3
 | |Sub System 1|Sub System 2|Sub System 4|
