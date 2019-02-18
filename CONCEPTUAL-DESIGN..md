@@ -100,6 +100,7 @@ A boy in an upcoming Rangoli competition wants to show his talent of creating a 
 
 ## Design 2
 
+![](https://user-images.githubusercontent.com/46929181/52943398-0d6d8080-3393-11e9-84bc-c6f3ecb6dbe1.png)
 
 ## Design 3
 
