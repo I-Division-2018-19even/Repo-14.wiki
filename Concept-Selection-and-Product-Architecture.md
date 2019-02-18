@@ -46,17 +46,17 @@ The Best Concept selected is Design 2.
 ||Automatic|0|As all the machines are controlled by machine they are fully automatic but in this machine it has pulley mechanisms so there are chances of belt slippage as that of design.|
  
 
-# Selected design
+# SELECTED  DESIGN
 
 ![](https://user-images.githubusercontent.com/46931979/52916840-51687300-330a-11e9-924f-51292c963548.png)
 
 
-# Glass box with identified subsystems
+# GLASS  BOX WITH IDENTIFIED  SUBSYSTEMS
 
 ![](https://user-images.githubusercontent.com/46932559/52942930-fc703f80-3391-11e9-8329-e1b071317e66.png)
 
 
-# Identified Sub Systems list:
+# IDENTIFIED SUB SYSTEMS LIST:
 
 |Sl.No|Sub System name|
 |-----|--------------|
@@ -66,7 +66,7 @@ The Best Concept selected is Design 2.
 |4| Drawing unit |
 
 
-# System Interaction details table
+# SYSTEM INTERACTION DETAILS TABLE
 
 ## Sub System 1
 
@@ -115,4 +115,4 @@ Data processing unit has the material interaction with storage unit as the proce
 
 ## Explanation:
 
-Drawing unit has the data interaction with all the units as the drawing unit has to take input from all the systems
+Drawing unit has the data interaction with all the units as the drawing unit has to take input from all the systems.
