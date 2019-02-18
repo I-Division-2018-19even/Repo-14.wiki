@@ -86,8 +86,8 @@ The Best Concept selected is Design 2.
 | |Sub System 1|Sub System 3|Sub System 4|
 |-|------------|------------|------------|
 |Energy Interaction| 0 | 0 | 0 |
-|Data Interaction| 1| 1 | |
-|Material Interaction| 0 | 0 | |
+|Data Interaction| 1| 1 | 1 |
+|Material Interaction| 0 | 0 | 0 |
 |Spatial Interaction| 0 | 0 | 0 |
 
 ## Explanation:
@@ -96,8 +96,8 @@ The Best Concept selected is Design 2.
 | |Sub System 1|Sub System 2|Sub System 4|
 |-|------------|------------|------------|
 |Energy Interaction| 0 | 0 | 0 |
-|Data Interaction| | | |
-|Material Interaction| | | |
+|Data Interaction| 0 | 1 | 1 |
+|Material Interaction| 1 | 0 | 0 |
 |Spatial Interaction| 0 | 0 | 0 |
 
 ## Explanation:
@@ -106,8 +106,8 @@ The Best Concept selected is Design 2.
 | |Sub System 1|Sub System 2|Sub System 3|
 |-|------------|------------|------------|
 |Energy Interaction| 0 | 0 | 0 |
-|Data Interaction| | | |
-|Material Interaction| | | |
+|Data Interaction| 1 | 1 | 1 |
+|Material Interaction| 1 | 0 | 0 |
 |Spatial Interaction| 0 | 0 | 0 |
 
 ## Explanation:
