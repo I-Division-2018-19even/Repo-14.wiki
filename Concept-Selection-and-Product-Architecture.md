@@ -106,3 +106,5 @@ Data processing unit has the material interaction with storage unit as the proce
 
 ## **Functional tree v/s component hierarchy**
 
+![](https://user-images.githubusercontent.com/46929181/53064493-08711400-34ee-11e9-8144-7cb4b2384a0d.png)
+
