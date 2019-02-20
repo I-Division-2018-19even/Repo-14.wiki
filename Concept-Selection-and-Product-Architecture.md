@@ -60,10 +60,9 @@ The Best Concept selected is Design 2.
 
 |Sl.No|Sub System name|
 |-----|--------------|
-|1| Storage unit  |
-|2| Input unit |
-|3| Data processing unit|
-|4| Drawing unit |
+|1| Storage unit &   |
+|2| Input unit & Data processing unit |
+|3| Drawing unit |
 
 
 # SYSTEM INTERACTION DETAILS TABLE
@@ -71,51 +70,39 @@ The Best Concept selected is Design 2.
 ## Sub System 1
 
 
-| |Sub System 2|Sub System 3|Sub system 4|
-|-|------------|------------|------------|
-|Energy Interaction| 0 | 0 | 0 |
-|Data Interaction| 1 | 0| 0 |
-|Material Interaction| 0 | 0 | 1 |
-|Spatial Interaction| 0 | 1 | 1 |
+| |Sub System 2|Sub System 3|
+|-|------------|------------|
+|Energy Interaction| 0 | 0 |
+|Data Interaction| 1 | 0| 
+|Material Interaction| 0 | 0 | 
+|Spatial Interaction| 0 | 1 | 
 
 ## Explanation:
 The Storage unit stores the materials the user has given and indicates the user if it is empty.It also helps in the supplying of right amount of material to the drawing unit as per the instruction of data processing unit.As it is the main unit it has the spatial interaction with processing unit and the drawing unit.
 
 ## Sub System 2
 
-| |Sub System 1|Sub System 3|Sub System 4|
-|-|------------|------------|------------|
-|Energy Interaction| 0 | 0 | 0 |
-|Data Interaction| 1| 1 | 1 |
-|Material Interaction| 0 | 0 | 0 |
-|Spatial Interaction| 0 | 0 | 0 |
+| |Sub System 1|Sub System 3|
+|-|------------|------------|
+|Energy Interaction| 0 | 0 | 
+|Data Interaction| 1| 1 | 
+|Material Interaction| 0 | 0 | 
+|Spatial Interaction| 0 | 0 | 
 
 ## Explanation:
 The Input unit reads the data from the user and sends the recieved data to processing unit and it also sends the data to the drawing unit.
 
 ## Sub System 3
-| |Sub System 1|Sub System 2|Sub System 4|
-|-|------------|------------|------------|
-|Energy Interaction| 0 | 0 | 0 |
-|Data Interaction| 0 | 1 | 1 |
-|Material Interaction| 1 | 0 | 0 |
-|Spatial Interaction| 0 | 0 | 0 |
+| |Sub System 1|Sub System 2|
+|-|------------|------------|
+|Energy Interaction| 0 | 0 | 
+|Data Interaction| 0 | 1 | 
+|Material Interaction| 1 | 0 | 
+|Spatial Interaction| 0 | 0 | 
 
 ## Explanation:
 
-Data processing unit has the material interaction with storage unit as the processed data will instruct the drawing unit how to move to produce the input patterns.
-
-## Sub System 4
-| |Sub System 1|Sub System 2|Sub System 3|
-|-|------------|------------|------------|
-|Energy Interaction| 0 | 0 | 0 |
-|Data Interaction| 0 | 1 | 1 |
-|Material Interaction| 1 | 0 | 0 |
-|Spatial Interaction| 0 | 0 | 0 |
-
-## Explanation:
-
-Drawing unit has the data interaction with all the units as the drawing unit has to take input from all the systems.
+Data processing unit has the material interaction with storage unit as the processed data will instruct the drawing unit how to move to produce the input patterns. Drawing unit has the data interaction with all the units as the drawing unit has to take input from all the systems.
 
 ## **Functional tree v/s component hierarchy**
 
