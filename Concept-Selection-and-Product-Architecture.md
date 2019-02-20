@@ -60,9 +60,9 @@ The Best Concept selected is Design 2.
 
 |Sl.No|Sub System name|Working Members|
 |-----|---------------|-------|
-|1| Storage unit & Dropping unit   |Avinash & Darshan|
+|1| Storage unit & Dropping unit   |Avinash |
 |2| Input unit & Data processing unit | Chirantan & Puneeth|
-|3| Drawing unit |Avinash & Darshan|
+|3| Drawing unit |Darshan|
 
 
 # SYSTEM INTERACTION DETAILS TABLE
