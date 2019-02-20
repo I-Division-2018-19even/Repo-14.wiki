@@ -58,7 +58,7 @@ The Best Concept selected is Design 2.
 
 # IDENTIFIED SUB SYSTEMS LIST:
 
-|Sl.No|Sub System name|members|
+|Sl.No|Sub System name|Working Members|
 |-----|---------------|-------|
 |1| Storage unit & Dropping unit   |Avinash & Darshan|
 |2| Input unit & Data processing unit | Chirantan & Puneeth|
