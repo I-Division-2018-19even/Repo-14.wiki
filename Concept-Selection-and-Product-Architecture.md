@@ -104,7 +104,7 @@ The Input unit reads the data from the user and sends the recieved data to proce
 
 Data processing unit has the material interaction with storage unit as the processed data will instruct the drawing unit how to move to produce the input patterns. Drawing unit has the data interaction with all the units as the drawing unit has to take input from all the systems.
 
-## **Functional tree v/s component hierarchy**
+# **Functional tree v/s component hierarchy**
 
 ![](https://user-images.githubusercontent.com/46929181/53064493-08711400-34ee-11e9-8144-7cb4b2384a0d.png)
 
