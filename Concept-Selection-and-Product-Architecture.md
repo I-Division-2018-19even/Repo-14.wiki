@@ -60,7 +60,7 @@ The Best Concept selected is Design 2.
 
 |Sl.No|Sub System name|
 |-----|--------------|
-|1| Storage unit &   |
+|1| Storage unit & Dropping unit   |
 |2| Input unit & Data processing unit |
 |3| Drawing unit |
 
@@ -74,8 +74,8 @@ The Best Concept selected is Design 2.
 |-|------------|------------|
 |Energy Interaction| 0 | 0 |
 |Data Interaction| 1 | 0| 
-|Material Interaction| 0 | 0 | 
-|Spatial Interaction| 0 | 1 | 
+|Material Interaction| 0 | 1 | 
+|Spatial Interaction| 1 | 1 | 
 
 ## Explanation:
 The Storage unit stores the materials the user has given and indicates the user if it is empty.It also helps in the supplying of right amount of material to the drawing unit as per the instruction of data processing unit.As it is the main unit it has the spatial interaction with processing unit and the drawing unit.
