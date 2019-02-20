@@ -53,7 +53,7 @@ The Best Concept selected is Design 2.
 
 # GLASS  BOX WITH IDENTIFIED  SUBSYSTEMS
 
-![](https://user-images.githubusercontent.com/46932559/52942930-fc703f80-3391-11e9-8329-e1b071317e66.png)
+
 
 
 # IDENTIFIED SUB SYSTEMS LIST:
@@ -106,4 +106,3 @@ Data processing unit has the material interaction with storage unit as the proce
 
 ## **Functional tree v/s component hierarchy**
 
-![](https://user-images.githubusercontent.com/46932559/52944685-05631000-3396-11e9-992a-d10841c39c3b.png)
