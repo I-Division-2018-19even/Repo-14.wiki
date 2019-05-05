@@ -1,3 +1,3 @@
-### Circuit diagram of an individual subsystem.
+## Circuit diagram of an individual subsystem.
 
-## Dropping unit:
+### Dropping unit:
