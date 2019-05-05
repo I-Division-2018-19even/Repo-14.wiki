@@ -21,4 +21,8 @@
 ## **interaction aspect details**
 ***
 
+### Energy interaction details
+* The stepper motor had to be given 12v supply from the motor driver.
+* The servo required 5v power supply from the Arduino.
+
  
