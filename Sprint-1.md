@@ -25,4 +25,6 @@
 * The stepper motor had to be given 12v supply from the motor driver.
 * The servo required 5v power supply from the Arduino.
 
+### Data interaction
+* the motor is given specific set of instructions from arduino.ide software through arduino mega board 
  
