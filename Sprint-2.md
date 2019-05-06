@@ -3,7 +3,7 @@
 # Y-plotter and dropping unit 
 ***
 
-## materials required for fabircation ****
+## materials required for fabircation
 1. aluminium rod 6mm
 2. nylon rod 14mm 
 3. wood planks 9cm X 7cm
@@ -14,6 +14,12 @@
 10. servo motor
 11. stepper motor
 12. motor clamps
+
+
+## interaction details
+***
+
+
 
 
 
