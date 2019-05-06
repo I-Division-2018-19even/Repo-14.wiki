@@ -26,6 +26,85 @@
 * The stepper motor was sent data from Arduino about the required movement and to control.
 * The input was given from MIT app we have built.
 
+## code
+***
+int a=4; int b=5; int c=6; int d=7;
+
+#include<Servo.h> Servo myservo; int pos=0;
+
+void setup() { pinMode(a, OUTPUT);
+
+pinMode(b, OUTPUT);
+
+pinMode(c, OUTPUT);
+
+pinMode(d, OUTPUT);
+
+myservo.attach(3); }
+
+void loop()
+
+{
+
+for (pos = 90; pos >= 0; pos -= 1)
+
+{
+
+ myservo.write(pos);            
+delay(5); 
+}
+
+digitalWrite(a,LOW);
+
+digitalWrite(b, LOW);
+
+digitalWrite(c, LOW);
+
+digitalWrite(d, HIGH);
+
+delay(5);
+
+digitalWrite(a, LOW);
+
+digitalWrite(b, LOW);
+
+digitalWrite(c, HIGH);
+
+digitalWrite(d, LOW);
+
+delay(5);
+
+digitalWrite(a, LOW);
+
+digitalWrite(b, HIGH);
+
+digitalWrite(c, LOW);
+
+digitalWrite(d, LOW);
+
+delay(5);
+
+digitalWrite(a, HIGH);
+
+digitalWrite(b, LOW);
+
+digitalWrite(c, LOW);
+
+digitalWrite(d, LOW);
+
+delay(5);
+
+for (pos = 0; pos <= 90; pos += 1)
+
+{
+
+myservo.write(pos);             
+delay(15);                      
+}
+
+}
+
+
 
 
 
