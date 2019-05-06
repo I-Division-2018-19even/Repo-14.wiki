@@ -18,7 +18,13 @@
 
 ## interaction details
 ***
+### Energy interaction
+* The stepper motor was supplied with 12V power from the motor driver
+* the motor driver was supplied with 12V power. 
 
+### Data interaction
+* The stepper motor was sent data from Arduino about the required movement and to control.
+* The input was given from MIT app we have built.
 
 
 
