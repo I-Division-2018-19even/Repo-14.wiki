@@ -9,4 +9,4 @@
 ### Circuit diagram of the drawing unit:
 
 ## BOM of the drawing unit:
-https://github.com/I-Division-2018-19even/Repo-14/blob/master/Screenshot%202019-05-05%20at%2010.26.32%20PM.png
+![](https://github.com/I-Division-2018-19even/Repo-14/blob/master/Screenshot%202019-05-05%20at%2010.26.32%20PM.png)
