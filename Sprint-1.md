@@ -31,49 +31,6 @@
 ## **code**
 ***
 
-const int stepPinb = 10;
-const int dirPinb = 11;
-int pos=0;
- 
-void setup () {
-// Define os dois pinos como Saídas
-
-
-pinMode (stepPinb, OUTPUT);
-pinMode (dirPinb, OUTPUT);
-}     
-void loop() {
-
-pinMode (stepPinb, OUTPUT);
-  
-     digitalWrite(dirPinb, HIGH);
-{ 
-     for(int x = 0; x < 500; x++)
-     {
-      digitalWrite(stepPinb,HIGH);
-      delayMicroseconds(50);
-      digitalWrite(stepPinb,LOW);
-      delayMicroseconds(50);
-      delay(10);
-      }
-}
-
-
- digitalWrite(dirPinb, LOW);
-{ 
-     for(int x = 0; x < 500; x++)
-     {
-      digitalWrite(stepPinb,HIGH);
-      delayMicroseconds(50);
-      digitalWrite(stepPinb,LOW);
-      delayMicroseconds(50);
-      delay(10);
-      }
-      
-}
-exit(0);}
-
-
 
 
 
