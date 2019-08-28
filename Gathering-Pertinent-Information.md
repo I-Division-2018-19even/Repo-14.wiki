@@ -4,7 +4,6 @@
 
 ## sources
 ***
-![](![fig[4]:X-Y plotter mechanism](http://archive.fabacademy.org/2016/fablabvigyanashram/teamWork/img/3dModel.jpg))
  
 
 There are many sources regarding this project, but all the projects do not provide us with direct information required to build the rangoli drawing machine.
